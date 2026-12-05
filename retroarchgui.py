@@ -9,6 +9,7 @@ from operator import attrgetter
 from sorter import Sorter
 import _thread
 import wckToolTips
+import imagefields
 from functools import partial
 
 
@@ -35,6 +36,7 @@ class RetroarchGUI:
         self.romsetFrame = None
         self.selectExportDirButton = None
         self.imagesFrame = None
+        self.imageFields = None
         self.parametersFrame = None
         self.preferedSetLabel = None
         self.preferedSetComboBox = None
@@ -51,6 +53,7 @@ class RetroarchGUI:
     def draw(self):
         self.__drawRomsetFrame()
         self.__drawImagesFrame()
+        imagefields.alignLabelColumns(self.romsetFrame, self.imagesFrame)
         self.__drawParametersFrame()
         self.__drawButtonsFrame()
 
@@ -109,24 +112,13 @@ class RetroarchGUI:
         self.imagesFrame = ttk.LabelFrame(self.tabFrame, text="Images", padding=(10, 5))
         self.imagesFrame.grid(column=0, row=1, sticky="EW", pady=5)
         self.imagesFrame.grid_columnconfigure(1, weight=1)
-        setRow = 0
-        for path in self.configuration['images'].split('|'):
-            pathLabel = self.guiStrings['images'].label + ' #' + str(setRow + 1)
-            label = ttk.Label(self.imagesFrame, text=pathLabel)
-            wckToolTips.register(label, self.guiStrings['images'].help)
-            label.grid(column=0, row=setRow, padx=5, sticky="W")
-            self.guiVars[pathLabel] = Tk.StringVar()
-            self.guiVars[pathLabel].set(path.strip())
-            entry = ttk.Entry(self.imagesFrame, textvariable=self.guiVars[pathLabel])
-            entry.grid(column=1, row=setRow, padx=5, sticky="WE")
-            selectImagesPathButton = ttk.Button(self.imagesFrame, text=self.guiStrings['selectImages'].label,
-                                               command=lambda feLabel=pathLabel: self.__openFileExplorer(True, feLabel,
-                                                                                                         None, feLabel))
-            selectImagesPathButton.grid(column=2, row=setRow, padx=5, sticky="WE")
-            wckToolTips.register(selectImagesPathButton, self.guiStrings['selectImages'].help)
-            setRow = setRow + 1
+        self.imageFields = imagefields.ImageFields(
+            self.imagesFrame, self.guiStrings, self.guiVars,
+            lambda key: self.__openFileExplorer(True, key, None, key))
+        self.imageFields.draw(self.configuration['images'])
 
-        ttk.Separator(self.imagesFrame, orient=Tk.HORIZONTAL).grid(column=0, row=setRow, columnspan=3, padx=5, pady=5,
+        setRow = imagefields.FIRST_ROW_BELOW
+        ttk.Separator(self.imagesFrame, orient=Tk.HORIZONTAL).grid(column=0, row=setRow, columnspan=4, padx=5, pady=5,
                                                                    sticky="EW")
         setRow = setRow + 1
         imgFormatLabel = ttk.Label(self.imagesFrame, text=self.guiStrings['imgNameFormat'].label)
@@ -331,9 +323,7 @@ class RetroarchGUI:
                 if key.help:
                     confFile.write('# ' + key.help.replace('#n', '\n# ') + '\n')
                 if key.id == 'images':
-                    imagesValue = self.guiVars[self.guiStrings['images'].label + ' #1'].get()
-                    if self.guiStrings['images'].label + ' #2' in self.guiVars:
-                        imagesValue = imagesValue + '|' + self.guiVars[self.guiStrings['images'].label + ' #2'].get()
+                    imagesValue = self.imageFields.value()
                     confFile.write(key.id + ' = ' + imagesValue + '\n')
                 elif key.id == 'keepLevel':
                     confFile.write(key.id + ' = ' + str(Sorter.getIntStatus(self.guiVars[key.id].get())) + '\n')
@@ -349,10 +339,7 @@ class RetroarchGUI:
             if key.id not in ['verify', 'save', 'proceed', 'confirm', 'selectRomsetDir', 'selectDat',
                               'selectExportDir', 'selectImages', 'selectIni']:
                 if key.id == 'images':
-                    imagesValue = self.guiVars[self.guiStrings['images'].label + ' #1'].get()
-                    if self.guiStrings['images'].label + ' #2' in self.guiVars:
-                        imagesValue = imagesValue + '|' + self.guiVars[self.guiStrings['images'].label + ' #2'].get()
-                    self.configuration['images'] = imagesValue
+                    self.configuration['images'] = self.imageFields.value()
                 elif key.id == 'keepLevel':
                     self.configuration['keepLevel'] = str(Sorter.getIntStatus(self.guiVars[key.id].get()))
                 else:
@@ -365,7 +352,7 @@ class RetroarchGUI:
         error = False
         datOnly = self.guiVars['datOnly'].get() == 1
         # no romset nor images needed in dat only mode
-        keys = ['exportDir'] if datOnly else Sorter.setKeys + ['exportDir', 'Images folder #1', 'Images folder #2']
+        keys = ['exportDir'] if datOnly else Sorter.setKeys + ['exportDir'] + self.imageFields.filledKeys()
         for key in keys:
             if not os.path.exists(self.guiVars[key].get()):
                 error = True
