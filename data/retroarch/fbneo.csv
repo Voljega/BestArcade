@@ -263,7 +263,7 @@ Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comment
 3;Homebrews;Xeno Crisis (NGM-BB01) (NGH-BB01);xenocrisis;2019;Bitmap Bureau;;;
 3;Misc;96 Flag Rally;flagrall;1996;unknown;;;
 3;Misc;Ali Baba and 40 Thieves;alibaba;1982;Sega;;;
-3;Misc;Alien Arena (Stargate upgrade);alienaru;1985;Duncan Brown;;;
+3;Misc;Alien Arena;alienar;1985;Duncan Brown;;;
 3;Misc;Amidar;amidar;1981;Konami;;;
 3;Misc;Angel Kids (Japan);angelkds;1988;Sega / Nasco?;Miscellaneous;;
 3;Misc;Anteater;anteater;1982;Stern (Tago license);;;
@@ -315,7 +315,7 @@ Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comment
 3;Misc;Demolition Derby (MCR-3 Mono Board Version);demoderm;1984;Bally Midway;;;
 3;Misc;Desert Dan;desertdn;1982;Video Optics;;;
 3;Misc;Devil Fish;devilfsh;1982;Artic;;;
-3;Misc;Diamond Run;diamond;1985;KH Video;;;
+3;Misc;Diamond Run;diamrun;1985;KH Video;;;
 3;Misc;Dice - The Dice Game!;dicegame;199?;bootleg (Tuning);;;
 3;Misc;Dig Dug (rev 2);digdug;1982;Namco;Miscellaneous;;
 3;Misc;Dig Dug II (New Ver.);digdug2;1985;Namco;;;
@@ -1040,7 +1040,7 @@ Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comment
 3;ShootEmUp;1944: The Loop Master (USA 000620);1944;2000;Eighting / Raizing (Capcom license);;;
 3;ShootEmUp;1945k III (newer, OPCX2 PCB);1945kiii;2000;Oriental Soft;Miscellaneous;;
 3;ShootEmUp;19XX: The War Against Destiny (USA 951207);19xx;1996;Capcom;CPS2;;
-3;ShootEmUp;4 Fun in 1;4in1;1981;Armenia / Food and Fun;;;
+3;ShootEmUp;4 Fun in 1;4funin1;1981;Armenia / Food and Fun;;;
 3;ShootEmUp;4-D Warriors (315-5162);4dwarrio;1985;Coreland / Sega;;;
 3;ShootEmUp;800 Fathoms;800fath;1981;Amenip (US Billiards Inc. license);;;
 3;ShootEmUp;A.D. 2083;ad2083;1983;Midcoin;;;

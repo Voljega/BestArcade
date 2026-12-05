@@ -7,6 +7,7 @@ import utils
 import fav
 import dat
 import properties
+import chihiro
 
 class BasicSorter:
 
@@ -20,6 +21,11 @@ class BasicSorter:
 
     def process(self):
         self.__prepare()
+        # checked before the output directory is emptied
+        if self.__isChihiro() and not self.__isDryRun() and chihiro.findChdman(self.scriptDir) is None:
+            self.logger.log('chdman was not found, it is needed to convert Chihiro games', self.logger.ERROR)
+            self.postProcess()
+            return
         # create bestarcade romsets
         self.logger.log('\n<--------- Create Sets --------->')
         self.__createSets(self.dats)
@@ -46,6 +52,16 @@ class BasicSorter:
     def __isDatOnly(self):
         return self.configuration.get('datOnly') == '1'
 
+    def __isDryRun(self):
+        # nothing to copy without a romset
+        return self.configuration['dryRun'] == '1' or self.__isDatOnly()
+
+    def __isChihiro(self):
+        return self.setKey == chihiro.SET_KEY
+
+    def __extension(self):
+        return '.bin' if self.__isChihiro() else '.zip'
+
     def __useSystems(self, configuration):
         systems = []
         # in dat only mode there is no romset to look for
@@ -64,8 +80,7 @@ class BasicSorter:
             os.makedirs(self.configuration['exportDir'])
 
         datOnly = self.__isDatOnly()
-        # nothing to copy without a romset
-        dryRun = True if self.configuration['dryRun'] == '1' or datOnly else False
+        dryRun = self.__isDryRun()
         useGenreSubFolder = True if self.configuration['genreSubFolders'] == '1' else False
         scrapeImages = True if self.configuration['useImages'] == '1' and self.configuration['images'] else False
 
@@ -89,6 +104,11 @@ class BasicSorter:
             self.bioses = self.favorites['[BIOSES]']
             del self.favorites['[BIOSES]']
 
+        # Chihiro bios files are extracted once for the emulator, not copied alongside the games
+        if self.__isChihiro() and not datOnly:
+            chihiro.extractBios(self.configuration[self.setKey], self.bioses, self.configuration['exportDir'], dryRun,
+                                self.logger)
+
         for genre in self.favorites.keys():
             self.logger.log("Handling genre " + genre)
 
@@ -100,7 +120,7 @@ class BasicSorter:
                                        genre + '.png', self.setKey, dryRun)
 
             # copy bios in each subdirectory
-            for bios in self.bioses:
+            for bios in [] if self.__isChihiro() else self.bioses:
                 setBios = os.path.join(self.configuration[self.setKey], bios + ".zip")
                 utils.setFileCopy(self.configuration['exportDir'], setBios, genre, bios, self.setKey, useGenreSubFolder,
                                   dryRun)
@@ -127,16 +147,19 @@ class BasicSorter:
                                              self.properties[game].chd == 'yes'
                     # a game is in the set if it is in the dat when there is no romset
                     inSet = game in dats[self.setKey] if datOnly else os.path.exists(setRom)
+                    if inSet and not excludedBecauseCHDGame and self.__isChihiro() and not datOnly:
+                        inSet = self.__convertChihiro(game, genre, dats[self.setKey], useGenreSubFolder, dryRun)
                     if inSet and not excludedBecauseCHDGame:
                         multiNameRomFound = True
                         image = self.configuration['imgNameFormat'].replace('{rom}', game)
-                        utils.setFileCopy(self.configuration['exportDir'], setRom, genre, game,
-                                          self.setKey, useGenreSubFolder, dryRun)
-                        utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game,
-                                         self.setKey, useGenreSubFolder, dryRun)
+                        if not self.__isChihiro():
+                            utils.setFileCopy(self.configuration['exportDir'], setRom, genre, game,
+                                              self.setKey, useGenreSubFolder, dryRun)
+                            utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game,
+                                             self.setKey, useGenreSubFolder, dryRun)
                         utils.writeCSV(CSVs[self.setKey], game, None, genre, dats[self.setKey], None, self.setKey)
                         utils.writeGamelistEntry(gamelists[self.setKey], game, image, dats[self.setKey], genre,
-                                                 useGenreSubFolder, None, self.setKey, None)
+                                                 useGenreSubFolder, None, self.setKey, None, self.__extension())
                         roots[self.setKey].append(dats[self.setKey][game].node) if game in dats[self.setKey] else None
                         if scrapeImages:
                             imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
@@ -154,10 +177,27 @@ class BasicSorter:
         CSVs[self.setKey].close()
         gamelist.closeWrite(gamelists[self.setKey])
 
+    def __convertChihiro(self, game, genre, dat, useGenreSubFolder, dryRun):
+        """Convert the game into the output directory, in dry run only check that it can be"""
+        folders = [self.configuration.get('chd'), self.configuration[self.setKey]]
+        chdPath = chihiro.findCHD(folders, game, dat)
+        if chdPath is None:
+            self.logger.log('    No CHD found for ' + game, self.logger.WARNING)
+            return False
+        if dryRun:
+            return True
+        outputDir = os.path.join(self.configuration['exportDir'], self.setKey, genre if useGenreSubFolder else '')
+        self.logger.log('    Converting ' + game + ', this takes a while...')
+        zipPath = os.path.join(self.configuration[self.setKey], game + '.zip')
+        converted = chihiro.convert(self.scriptDir, game, zipPath, chdPath, outputDir, self.logger)
+        if not converted:
+            self.logger.log('    Conversion of ' + game + ' failed', self.logger.ERROR)
+        return converted
+
     def __checkErrors(self):
         foundErrors = False
         useGenreSubFolder = True if self.configuration['genreSubFolders'] == '1' else False
-        dryRun = True if self.configuration['dryRun'] == '1' or self.__isDatOnly() else False
+        dryRun = self.__isDryRun()
         if not dryRun:
             for genre in self.favorites:
                 for favs in self.favorites[genre]:
@@ -172,9 +212,9 @@ class BasicSorter:
                         if multiNameRomFound:
                             break
                         if useGenreSubFolder:
-                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, genre, name + ".zip")
+                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, genre, name + self.__extension())
                         else:
-                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, name + ".zip")
+                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, name + self.__extension())
                         if os.path.exists(setRom):
                             multiNameRomFound = True
 

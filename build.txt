@@ -7,7 +7,7 @@ AUTOMATIC BUILD:
 - use build.bat, you can then find your build in the build directory. The version number comes from `version.py`, bump it before building a release
 
 MANUAL BUILD:
-- Copy all `.py` files and the `bestarcade.ico` file in a work directory
+- Copy all `.py` files (including the one in `bin`) and the `bestarcade.ico` file in a work directory
 - Go into the work directory and type : `pyinstaller --icon=bestarcade.ico --clean --collect-all ttkbootstrap -F BestArcade.py`
 - Your exe will be generated into a `dist` subDirectory
-- Just copy README.md, bestarcade.ico, BestArcade.sh, build.txt and data and GUI directories alongside the BestArcade exe, and create an empty conf directory, and you're good to go
+- Just copy README.md, bestarcade.ico, BestArcade.sh, build.txt and data, bin and GUI directories alongside the BestArcade exe, and create an empty conf directory, and you're good to go

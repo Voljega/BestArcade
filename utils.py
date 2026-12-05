@@ -111,7 +111,8 @@ def writeGamelistHiddenEntry(gamelistFile, game, genre, useGenreSubFolder):
     gamelist.writeGamelistHiddenEntry(gamelistFile, game + ".zip", genre, useGenreSubFolder)
 
 
-def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder, test, setKey, testStatus):
+def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder, test, setKey, testStatus,
+                       extension='.zip'):
     frontPic = "./downloaded_images/" + image
 
     fullName = getGameName(game, dat, test, setKey)
@@ -146,5 +147,5 @@ def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder,
     desc = desc + ((notes + '\n') if notes else '')
     desc = desc + '        '
 
-    gamelist.writeGamelistEntry(gamelistFile, game + ".zip", name, desc, year, frontPic, developer, developer, genre,
+    gamelist.writeGamelistEntry(gamelistFile, game + extension, name, desc, year, frontPic, developer, developer, genre,
                                 useGenreSubFolder)

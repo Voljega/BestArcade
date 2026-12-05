@@ -192,7 +192,7 @@ class ArcadeGUI:
         wckToolTips.register(useImagesCheckButton, self.guiStrings['useImages'].help)
         useImagesCheckButton.grid(column=3, row=0, padx=20, sticky="W")
 
-        if self.setKey not in ['handheld', 'tvgames']:
+        if self.setKey not in ['handheld', 'tvgames', 'chihiro']:
             self.guiVars['excludeCHDGames'] = Tk.IntVar()
             self.guiVars['excludeCHDGames'].set(self.configuration['excludeCHDGames'])
             excludeCHDGamesCheckButton = ttk.Checkbutton(checkButtonsFrame, text=self.guiStrings['excludeCHDGames'].label,

@@ -399,7 +399,7 @@ Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comment
 2;Misc;Demolition Derby (MCR-3 Mono Board Version);demoderm;1984;Bally Midway;;bad controls (deadzone issue);
 3;Misc;Desert Dan;desertdn;1982;Video Optics;;;
 3;Misc;Devil Fish;devilfsh;1982;Artic;;sound very low;
-3;Misc;Diamond Run;diamond;1989;KH Video;;;
+3;Misc;Diamond Run;diamrun;1989;KH Video;;;
 3;Misc;Dice - The Dice Game!;dicegame;1991;bootleg (Tuning);;;
 3;Misc;Dig Dug (rev 2);digdug;1982;Namco;;;
 3;Misc;Dig Dug II (New Ver.);digdug2;1985;Namco;;;

@@ -10,6 +10,7 @@ if not exist .\build mkdir .\build
 cd build
 echo Copy build files
 copy ..\*.py .
+copy ..\bin\*.py .
 copy ..\*.ico .
 echo .
 echo .
@@ -35,6 +36,8 @@ copy ..\data\images\*.png .\dist\data\images
 copy ..\data\images\*.gif .\dist\data\images
 if not exist .\dist\data\retroarch mkdir .\dist\data\retroarch
 copy ..\data\retroarch\*.csv .\dist\data\retroarch
+if not exist .\dist\bin mkdir .\dist\bin
+copy ..\bin\*.* .\dist\bin
 if not exist .\dist\conf mkdir .\dist\conf
 if not exist .\dist\GUI mkdir .\dist\GUI
 copy ..\GUI\*.* .\dist\GUI
