@@ -256,8 +256,11 @@ class Sorter:
                                                      useGenreSubFolder, testForGame, setKey, testStatus)
                             roots[setKey].append(dats[setKey][game].node) if game in dats[setKey] else None
                             if scrapeImages:
-                                utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'], image,
-                                                   setKey, dryRun)
+                                imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
+                                                                image, setKey, dryRun)
+                                # images are not needed in dat only mode
+                                if not imageFound and not datOnly:
+                                    self.logger.log('    No image found for ' + game + ' (' + image + ')', self.logger.WARNING)
                     # Works only if most recent game is first in line (raidendx;raidndx not the opposite)
                     if len(selected) == 0 and not multiGameFoundInSet:
                         notInAnySet.append(game)

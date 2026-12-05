@@ -63,12 +63,14 @@ def setCHDCopy(exportDir, romsetCHD, genre, fileName, targetDir, useGenreSubFold
 
 
 def setImageCopy(exportDir, paths, fileName, targetDir, dryRun):
-    if not dryRun:
-        for path in paths.split('|'):
-            filePath = os.path.join(path.strip(), fileName)
-            if os.path.exists(filePath):
+    """Copy the image from the first folder having it, return False if none has it"""
+    for path in paths.split('|'):
+        filePath = os.path.join(path.strip(), fileName)
+        if os.path.exists(filePath):
+            if not dryRun:
                 shutil.copy2(filePath, os.path.join(exportDir, targetDir, 'downloaded_images', fileName))
-                return
+            return True
+    return False
 
 
 def getGameName(game, dat, test, setKey):

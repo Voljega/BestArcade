@@ -139,8 +139,11 @@ class BasicSorter:
                                                  useGenreSubFolder, None, self.setKey, None)
                         roots[self.setKey].append(dats[self.setKey][game].node) if game in dats[self.setKey] else None
                         if scrapeImages:
-                            utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'], image,
-                                               self.setKey, dryRun)
+                            imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
+                                                            image, self.setKey, dryRun)
+                            # images are not needed in dat only mode
+                            if not imageFound and not datOnly:
+                                self.logger.log('    No image found for ' + game + ' (' + image + ')', self.logger.WARNING)
 
                         self.logger.log(setRom)
 

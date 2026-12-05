@@ -12,7 +12,7 @@ This tool handles two types of usage :
 - generate retroarch sorted romsets (fbneo, regular mame) keeping only the games referenced in the [BestArcade list](https://docs.google.com/spreadsheets/d/1S5qAI-TEl7wfqg6w9VNEwKciMGUtw40n9PS4xslkG3s/edit?usp=sharing), above and equal to the working state level you choose.
   
 
-- generate dedicated system romsets : all arcade based on Best Arcade list, neo geo aes set, sega model 2 & 3 sets, atomiswave set, naomi & naomi 2 sets, namco2x6 set, handheld set, tvgames set
+- generate dedicated system romsets : all arcade based on Best Arcade list, neo geo aes set, sega model 1, 2 & 3 sets, gaelco set, hikaru set, taito gnet set, atomiswave set, naomi & naomi 2 sets, namco2x6 set, handheld set, tvgames set
 
 FbNeo version currently tested is Apr 30th, 2024
 Handheld supported romset is currently at mame 0.289 level

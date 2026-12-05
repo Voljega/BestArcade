@@ -19,10 +19,13 @@ class GUI:
     DEFAULT_FONT_SIZE = 9
     THEMES = {'Light': 'flatly', 'Dark': 'darkly'}
     SETTINGS_FILE = 'conf-settings.conf'
-    TABS = [('retroarch', 'Retroarch'), ('arcade', 'All Arcade'), ('neogeoaes', 'Neo Geo AES'),
-            ('model2', 'Sega Model 2'), ('model3', 'Sega Model 3'), ('atomiswave', 'Atomiswave'),
-            ('naomi', 'Naomi'), ('naomi2', 'Naomi 2'), ('namco2x6', 'Namco 2x6'), ('handheld', 'Handhelds'),
+    TABS = [('retroarch', 'Retroarch'), ('systems', 'Arcade Systems'), ('handheld', 'Handhelds'),
             ('tvgames', 'TV Games')]
+    # the systems of the Arcade Systems tab, chosen with its combobox
+    SYSTEMS = [('arcade', 'All Arcade'), ('atomiswave', 'Atomiswave'), ('gaelco', 'Gaelco'),
+               ('hikaru', 'Hikaru'), ('namco2x6', 'Namco 2x6'), ('naomi', 'Naomi'), ('naomi2', 'Naomi 2'),
+               ('neogeoaes', 'Neo Geo AES'), ('model1', 'Sega Model 1'), ('model2', 'Sega Model 2'),
+               ('model3', 'Sega Model 3'), ('taitognet', 'Taito GNet')]
 
     def __init__(self, scriptDir, logger, title):
         self.scriptDir = scriptDir
@@ -32,6 +35,8 @@ class GUI:
         self.settingsOpen = None
         self.notebook = None
         self.logTest = None
+        # (notebook height, console height) set by __fitConsole
+        self.fittedHeights = None
         self.theme = self.__loadTheme()
         self.style = ttkbootstrap.Style(theme=self.theme)
         # section titles in bold
@@ -178,8 +183,39 @@ class GUI:
         self.tabFrames[setKey] = frame
         if setKey == 'retroarch':
             RetroarchGUI(frame, self.scriptDir, self.logger, self).draw()
+        elif setKey == 'systems':
+            self.__drawSystems(frame)
         else:
             ArcadeGUI(frame, setKey, self.scriptDir, self.logger, self).draw()
+
+    # each system has its own frame, so that what was typed in it is kept when another one is chosen
+    def __drawSystems(self, tabFrame):
+        selectorFrame = ttk.Frame(tabFrame, padding=(10, 5))
+        selectorFrame.grid(column=0, row=0, sticky="W")
+        ttk.Label(selectorFrame, text='System').grid(column=0, row=0, padx=(0, 10), sticky="W")
+        titles = [title for _, title in self.SYSTEMS]
+        self.systemComboBox = ttk.Combobox(selectorFrame, values=titles, state='readonly',
+                                           height=len(titles))
+        self.systemComboBox.current(0)
+        self.systemComboBox.grid(column=1, row=0, sticky="W")
+        self.systemComboBox.bind('<<ComboboxSelected>>', lambda event: self.__showSystem(), add='+')
+
+        self.systemFrames = []
+        for setKey, _ in self.SYSTEMS:
+            frame = ttk.Frame(tabFrame)
+            frame.grid(column=0, row=1, sticky="EWN")
+            frame.grid_columnconfigure(0, weight=1)
+            ArcadeGUI(frame, setKey, self.scriptDir, self.logger, self).draw()
+            self.systemFrames.append(frame)
+        self.__showSystem()
+
+    def __showSystem(self):
+        selected = self.systemComboBox.current()
+        for index, frame in enumerate(self.systemFrames):
+            if index == selected:
+                frame.grid()
+            else:
+                frame.grid_remove()
 
     # a notebook gives the focus to the first widget of the tab it opens, which selects the text of an entry
     def __clearTabFocus(self):
@@ -233,8 +269,13 @@ class GUI:
 
     def disableOtherTabs(self, setKey, disable=True):
         state = 'disabled' if disable else 'normal'
+        tabKey = setKey
+        if setKey in dict(self.SYSTEMS):
+            tabKey = 'systems'
+        # the running system stays the one shown
+        self.systemComboBox['state'] = 'disabled' if disable else 'readonly'
         for key, frame in self.tabFrames.items():
-            if key != setKey:
+            if key != tabKey:
                 self.notebook.tab(frame, state=state)
 
     # CONSOLE STUFF
@@ -245,7 +286,12 @@ class GUI:
         self.consoleFrame.grid(column=0, row=5, sticky="EW", pady=5)
         self.consoleFrame.grid_columnconfigure(0, weight=1)
         self.logTest = Tk.Text(self.consoleFrame, height=16, state='disabled', wrap='word')
-        self.logTest.grid(column=0, row=0, sticky="EW")
+        self.logTest.grid(column=0, row=0, sticky="NSEW")
+        # the height of the frame is set by __fitConsole, the text and its scrollbar fill it
+        self.consoleFrame.grid_rowconfigure(0, weight=1)
+        self.consoleHeight = self.logTest.winfo_reqheight()
+        self.consoleFrame.configure(height=self.consoleHeight)
+        self.consoleFrame.grid_propagate(False)
         self.__colorConsole()
         self.logTest.tag_config('ERROR', background='black', foreground='red')
         self.logTest.tag_config('WARNING', background='black', foreground='orange')
@@ -257,6 +303,19 @@ class GUI:
         self.logTest['yscrollcommand'] = self.scrollbar.set
         self.logTest.after(10, self.updateConsoleFromQueue)
 
+    # The first tab is the tallest one: on the others, the console takes the room they don't need, so that the
+    # window keeps the same height. Checked continuously as lines can be added to a tab at any time
+    def __fitConsole(self):
+        page = self.notebook.nametowidget(self.notebook.select())
+        pageHeight = page.winfo_reqheight()
+        tallest = max(pageHeight, self.tabFrames['retroarch'].winfo_reqheight())
+        heights = (pageHeight, self.consoleHeight + tallest - pageHeight)
+        if heights != self.fittedHeights:
+            self.fittedHeights = heights
+            self.notebook.configure(height=heights[0])
+            self.consoleFrame.configure(height=heights[1])
+            self.logTest.see(Tk.END)
+
     # The theme gives its own colors to text widgets each time it is changed, the console is always black
     def __colorConsole(self):
         self.logTest.configure(background='black', foreground='yellow')
@@ -267,6 +326,7 @@ class GUI:
             line = self.logger.log_queue.get()
             self.__writeToConsole(line)
             self.root.update_idletasks()
+        self.__fitConsole()
         self.logTest.after(10, self.updateConsoleFromQueue)
 
     def __writeToConsole(self, msg):
