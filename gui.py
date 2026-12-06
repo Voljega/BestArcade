@@ -22,7 +22,8 @@ class GUI:
     TABS = [('retroarch', 'Retroarch'), ('systems', 'Arcade Systems'), ('handheld', 'Handhelds'),
             ('tvgames', 'TV Games')]
     # the systems of the Arcade Systems tab, chosen with its combobox
-    SYSTEMS = [('arcade', 'All Arcade'), ('atomiswave', 'Atomiswave'), ('gaelco', 'Gaelco'),
+    SYSTEMS = [('arcade', 'All Arcade'), ('atomiswave', 'Atomiswave'), ('cave3rd', 'Cave 3rd'),
+               ('gaelco', 'Gaelco'),
                ('hikaru', 'Hikaru'), ('namco2x6', 'Namco 2x6'), ('naomi', 'Naomi'), ('naomi2', 'Naomi 2'),
                ('neogeoaes', 'Neo Geo AES'), ('chihiro', 'Sega Chihiro'), ('model1', 'Sega Model 1'), ('model2', 'Sega Model 2'),
                ('model3', 'Sega Model 3'), ('taitognet', 'Taito GNet')]
