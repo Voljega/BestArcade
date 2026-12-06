@@ -3,7 +3,7 @@ iniFile;Roms selection;Path to the roms selection. Leave default if unsure
 selectIni;Select;Select ini file
 exportDir;Export directory;Path where your namco system 12 set will be created (original set will be left untouched)
 selectExportDir;Select;Select export folder
-namcos12;Mame set folder;Path to your mame set
+namco12;Mame set folder;Path to your mame set
 selectRomsetDir;Select;Select mame set folder
 chd;CHD set folder;Path to your CHD set
 selectCHDDir;Select;Select CHD set folder
