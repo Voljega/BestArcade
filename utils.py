@@ -44,13 +44,31 @@ def loadUIStrings(scriptDir, guiStringsFilename):
 
 
 # Sorting and generation
+# archive formats of the romsets, the first one found is used
+ROM_EXTENSIONS = ('.zip', '.7z')
+
+
+def findRom(folder, name):
+    """Path of the archive of the rom in the folder, None if there is none"""
+    for extension in ROM_EXTENSIONS:
+        path = os.path.join(folder, name + extension)
+        if os.path.exists(path):
+            return path
+    return None
+
+
+def romExtension(romPath):
+    """Extension of a found rom, .zip when there is no file (dat only mode)"""
+    return os.path.splitext(romPath)[1] if romPath else ROM_EXTENSIONS[0]
+
+
 def setFileCopy(exportDir, romsetFile, genre, fileName, targetDir, useGenreSubFolder, dryRun):
     if not dryRun:
-        if os.path.exists(romsetFile):
+        if romsetFile and os.path.exists(romsetFile):
             if useGenreSubFolder:
-                shutil.copy2(romsetFile, os.path.join(exportDir, targetDir, genre, fileName + ".zip"))
+                shutil.copy2(romsetFile, os.path.join(exportDir, targetDir, genre, fileName + romExtension(romsetFile)))
             else:
-                shutil.copy2(romsetFile, os.path.join(exportDir, targetDir, fileName + ".zip"))
+                shutil.copy2(romsetFile, os.path.join(exportDir, targetDir, fileName + romExtension(romsetFile)))
 
 
 def setCHDCopy(exportDir, romsetCHD, genre, fileName, targetDir, useGenreSubFolder, dryRun):
@@ -107,8 +125,8 @@ def writeCSV(csvFile, game, score, genre, dat, test, setKey):
             "%s;%s;%s;%s;%s;%s;%s;%s\n" % (genreExport, name, game, year, manufacturer, hardware, comments, notes))
 
 
-def writeGamelistHiddenEntry(gamelistFile, game, genre, useGenreSubFolder):
-    gamelist.writeGamelistHiddenEntry(gamelistFile, game + ".zip", genre, useGenreSubFolder)
+def writeGamelistHiddenEntry(gamelistFile, game, genre, useGenreSubFolder, extension='.zip'):
+    gamelist.writeGamelistHiddenEntry(gamelistFile, game + extension, genre, useGenreSubFolder)
 
 
 def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder, test, setKey, testStatus,

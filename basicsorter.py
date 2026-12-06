@@ -59,9 +59,6 @@ class BasicSorter:
     def __isChihiro(self):
         return self.setKey == chihiro.SET_KEY
 
-    def __extension(self):
-        return '.bin' if self.__isChihiro() else '.zip'
-
     def __useSystems(self, configuration):
         systems = []
         # in dat only mode there is no romset to look for
@@ -121,11 +118,12 @@ class BasicSorter:
 
             # copy bios in each subdirectory
             for bios in [] if self.__isChihiro() else self.bioses:
-                setBios = os.path.join(self.configuration[self.setKey], bios + ".zip")
+                setBios = utils.findRom(self.configuration[self.setKey], bios)
                 utils.setFileCopy(self.configuration['exportDir'], setBios, genre, bios, self.setKey, useGenreSubFolder,
                                   dryRun)
-                if bios in dats[self.setKey] if datOnly else os.path.exists(setBios):
-                    utils.writeGamelistHiddenEntry(gamelists[self.setKey], bios, genre, useGenreSubFolder)
+                if bios in dats[self.setKey] if datOnly else setBios:
+                    utils.writeGamelistHiddenEntry(gamelists[self.setKey], bios, genre, useGenreSubFolder,
+                                                   utils.romExtension(setBios))
 
             for favs in sorted(self.favorites[genre]):
                 # needed to handle multi names games
@@ -138,7 +136,7 @@ class BasicSorter:
                 for game in games:
                     if multiNameRomFound:
                         break
-                    setRom = os.path.join(self.configuration[self.setKey], game + ".zip")
+                    setRom = utils.findRom(self.configuration[self.setKey], game)
                     setCHD = os.path.join(self.configuration['chd'], game) if self.configuration.get('chd') \
                         else os.path.join(self.configuration[self.setKey], game)
                     excludedBecauseCHDGame = 'excludeCHDGames' in self.configuration and \
@@ -146,7 +144,7 @@ class BasicSorter:
                                              game in self.properties and \
                                              self.properties[game].chd == 'yes'
                     # a game is in the set if it is in the dat when there is no romset
-                    inSet = game in dats[self.setKey] if datOnly else os.path.exists(setRom)
+                    inSet = game in dats[self.setKey] if datOnly else setRom is not None
                     if inSet and not excludedBecauseCHDGame and self.__isChihiro() and not datOnly:
                         inSet = self.__convertChihiro(game, genre, dats[self.setKey], useGenreSubFolder, dryRun)
                     if inSet and not excludedBecauseCHDGame:
@@ -159,7 +157,8 @@ class BasicSorter:
                                              self.setKey, useGenreSubFolder, dryRun)
                         utils.writeCSV(CSVs[self.setKey], game, None, genre, dats[self.setKey], None, self.setKey)
                         utils.writeGamelistEntry(gamelists[self.setKey], game, image, dats[self.setKey], genre,
-                                                 useGenreSubFolder, None, self.setKey, None, self.__extension())
+                                                 useGenreSubFolder, None, self.setKey, None,
+                                                 '.bin' if self.__isChihiro() else utils.romExtension(setRom))
                         roots[self.setKey].append(dats[self.setKey][game].node) if game in dats[self.setKey] else None
                         if scrapeImages:
                             imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
@@ -168,7 +167,7 @@ class BasicSorter:
                             if not imageFound and not datOnly:
                                 self.logger.log('    No image found for ' + game + ' (' + image + ')', self.logger.WARNING)
 
-                        self.logger.log(setRom)
+                        self.logger.log(setRom or game)
 
         # writing and closing everything        
         treeSet = etree.ElementTree(roots[self.setKey])
@@ -189,6 +188,9 @@ class BasicSorter:
         outputDir = os.path.join(self.configuration['exportDir'], self.setKey, genre if useGenreSubFolder else '')
         self.logger.log('    Converting ' + game + ', this takes a while...')
         zipPath = os.path.join(self.configuration[self.setKey], game + '.zip')
+        if not os.path.isfile(zipPath):
+            self.logger.log('    Chihiro conversion needs ' + game + '.zip, .7z is not supported', self.logger.WARNING)
+            return False
         converted = chihiro.convert(self.scriptDir, game, zipPath, chdPath, outputDir, self.logger)
         if not converted:
             self.logger.log('    Conversion of ' + game + ' failed', self.logger.ERROR)
@@ -211,11 +213,10 @@ class BasicSorter:
                     for name in games:
                         if multiNameRomFound:
                             break
-                        if useGenreSubFolder:
-                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, genre, name + self.__extension())
-                        else:
-                            setRom = os.path.join(self.configuration['exportDir'], self.setKey, name + self.__extension())
-                        if os.path.exists(setRom):
+                        outputDir = os.path.join(self.configuration['exportDir'], self.setKey,
+                                                 genre if useGenreSubFolder else '')
+                        if os.path.exists(os.path.join(outputDir, name + '.bin')) if self.__isChihiro() \
+                                else utils.findRom(outputDir, name):
                             multiNameRomFound = True
 
                     if not multiNameRomFound:

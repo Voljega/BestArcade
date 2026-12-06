@@ -71,7 +71,7 @@ class Sorter:
     @staticmethod
     def __computeScore(setKey, setDir, game, test, dat=None):
         # without a romset (dat only), a game is in the set if it is in the dat
-        inSet = game in dat if dat is not None else os.path.exists(os.path.join(setDir, game + ".zip"))
+        inSet = game in dat if dat is not None else utils.findRom(setDir, game) is not None
         # always return -2 if game doesn't exist in set
         if not inSet:
             return -2
@@ -196,11 +196,12 @@ class Sorter:
             # copy bios in each subdirectory
             for bios in self.bioses:
                 for setKey in self.usingSystems:
-                    setBios = os.path.join(self.configuration[setKey], bios + ".zip")
+                    setBios = utils.findRom(self.configuration[setKey], bios)
                     utils.setFileCopy(self.configuration['exportDir'], setBios, genre, bios, setKey, useGenreSubFolder,
                                       dryRun)
-                    if bios in dats[setKey] if datOnly else os.path.exists(setBios):
-                        utils.writeGamelistHiddenEntry(gamelists[setKey], bios, genre, useGenreSubFolder)
+                    if bios in dats[setKey] if datOnly else setBios:
+                        utils.writeGamelistHiddenEntry(gamelists[setKey], bios, genre, useGenreSubFolder,
+                                                       utils.romExtension(setBios))
 
             for favs in sorted(self.favorites[genre]):
                 # needed to handle multi names games
@@ -235,7 +236,7 @@ class Sorter:
                     audit = audit + " SELECTED: " + str(selected)
 
                     for setKey in self.usingSystems:
-                        setRom = os.path.join(self.configuration[setKey], game + ".zip")
+                        setRom = utils.findRom(self.configuration[setKey], game)
                         setCHD = os.path.join(self.configuration['chd'], game) if self.configuration.get('chd') \
                             else os.path.join(self.configuration[setKey], game)
                         excludedBecauseCHDGame = 'excludeCHDGames' in self.configuration and \
@@ -253,7 +254,8 @@ class Sorter:
                             testStatus = self.getStatus(testForGame[setKey].status) \
                                 if testForGame is not None and setKey in testForGame else 'UNTESTED &amp; FRESHLY ADDED'
                             utils.writeGamelistEntry(gamelists[setKey], game, image, dats[setKey], genre,
-                                                     useGenreSubFolder, testForGame, setKey, testStatus)
+                                                     useGenreSubFolder, testForGame, setKey, testStatus,
+                                                     utils.romExtension(setRom))
                             roots[setKey].append(dats[setKey][game].node) if game in dats[setKey] else None
                             if scrapeImages:
                                 imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
