@@ -1,0 +1,12 @@
+
+[game]
+name=Zoids Infinity - EX
+gameid=NM00025
+platform=246
+
+[data]
+subdir=NM00025
+elf=proverb.elf
+dongle=NM00025.ps2
+mediasrc=NM00025.chd
+media=HDD

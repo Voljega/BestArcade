@@ -1,0 +1,12 @@
+
+[game]
+name=Mobile Suit Gundam SEED Destiny - Federation vs. Z.A.F.T. II
+gameid=NM00034
+platform=256
+
+[data]
+subdir=NM00034
+elf=proverb.elf
+dongle=NM00034.ps2
+mediasrc=NM00034.chd
+media=DVD

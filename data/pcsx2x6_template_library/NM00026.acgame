@@ -1,0 +1,12 @@
+
+[game]
+name=Tekken 5 - Dark Resurrection
+gameid=NM00026
+platform=256
+
+[data]
+subdir=NM00026
+elf=proverb.elf
+dongle=NM00026.ps2
+mediasrc=NM00026.chd
+media=DVD

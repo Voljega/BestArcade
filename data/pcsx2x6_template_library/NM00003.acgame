@@ -1,0 +1,12 @@
+
+[game]
+name=Technic Beat
+gameid=NM00003
+platform=246
+
+[data]
+subdir=NM00003
+elf=proverb.elf
+dongle=NM00003.ps2
+mediasrc=NM00003.chd
+media=DVD

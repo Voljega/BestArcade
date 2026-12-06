@@ -1,0 +1,12 @@
+
+[game]
+name=Wangan Midnight R
+gameid=NM00005
+platform=246
+
+[data]
+subdir=NM00005
+elf=proverb.elf
+dongle=NM00005.ps2
+mediasrc=NM00005.chd
+media=CD

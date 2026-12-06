@@ -1,0 +1,12 @@
+
+[game]
+name=Smash Court Pro Tournament
+gameid=NM00006
+platform=246
+
+[data]
+subdir=NM00006
+elf=proverb.elf
+dongle=NM00006.ps2
+mediasrc=NM00006.chd
+media=CD

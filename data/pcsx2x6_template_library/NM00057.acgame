@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 14
+gameid=NM00057
+platform=256
+
+[data]
+subdir=NM00057
+elf=proverb.elf
+dongle=NM00057.ps2
+mediasrc=NM00057.chd
+media=HDD

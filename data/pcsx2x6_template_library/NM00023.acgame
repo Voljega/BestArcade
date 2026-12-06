@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 7
+gameid=NM00023
+platform=256
+
+[data]
+subdir=NM00023
+elf=proverb.elf
+dongle=NM00023.ps2
+mediasrc=NM00023.chd
+media=DVD

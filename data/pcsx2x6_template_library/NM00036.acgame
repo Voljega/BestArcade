@@ -1,0 +1,12 @@
+
+[game]
+name=Whole Brain Training With Everybody
+gameid=NM00036
+platform=256
+
+[data]
+subdir=NM00036
+elf=proverb.elf
+dongle=NM00036.ps2
+mediasrc=NM00036.chd
+media=DVD

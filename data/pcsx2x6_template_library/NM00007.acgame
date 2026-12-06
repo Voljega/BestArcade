@@ -1,0 +1,12 @@
+
+[game]
+name=Soul Calibur II
+gameid=NM00007
+platform=246
+
+[data]
+subdir=NM00007
+elf=proverb.elf
+dongle=NM00007.ps2
+mediasrc=NM00007.chd
+media=DVD

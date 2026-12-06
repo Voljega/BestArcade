@@ -1,0 +1,12 @@
+
+[game]
+name=Tekken 5
+gameid=NM00019
+platform=256
+
+[data]
+subdir=NM00019
+elf=proverb.elf
+dongle=NM00019.ps2
+mediasrc=NM00019.chd
+media=DVD

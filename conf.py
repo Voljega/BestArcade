@@ -12,7 +12,7 @@ DEFAULT_DAT = 'mame.dat'
 # Defaults other than an empty value
 DEFAULT_VALUES = {'imgNameFormat': '{rom}.png', 'dryRun': '1', 'datOnly': '0', 'genreSubFolders': '1', 'useImages': '1',
                   'excludeCHDGames': '0', 'keepLevel': '0', 'keepNotTested': '1', 'exclusionType': 'NONE',
-                  'usePreferedSetForGenre': '0'}
+                  'usePreferedSetForGenre': '0', 'play': '0'}
 
 
 def defaultConf(guiStrings, scriptDir):

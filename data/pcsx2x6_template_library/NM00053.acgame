@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 12 - Asian Edition Taiwan
+gameid=NM00053
+platform=256
+
+[data]
+subdir=NM00053
+elf=proverb.elf
+dongle=NM00053.ps2
+mediasrc=NM00053.chd
+media=HDD

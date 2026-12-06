@@ -1,0 +1,12 @@
+
+[game]
+name=Ace Driver 3 - Final Turn
+gameid=NM00047
+platform=256
+
+[data]
+subdir=NM00047
+elf=proverb.elf
+dongle=NM00047.ps2
+mediasrc=NM00047.chd
+media=HDD

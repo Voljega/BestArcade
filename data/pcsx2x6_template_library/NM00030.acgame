@@ -1,0 +1,12 @@
+
+[game]
+name=Mobile Suit Gundam Quiz Warrior
+gameid=NM00030
+platform=246
+
+[data]
+subdir=NM00030
+elf=proverb.elf
+dongle=NM00030.ps2
+mediasrc=NM00030.chd
+media=DVD

@@ -1,0 +1,12 @@
+
+[game]
+name=The IDOLM@STER
+gameid=NM00022
+platform=246
+
+[data]
+subdir=NM00022
+elf=proverb.elf
+dongle=NM00022.ps2
+mediasrc=NM00022.chd
+media=HDD

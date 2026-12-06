@@ -1,0 +1,12 @@
+
+[game]
+name=Kinnikuman Muscle Grand Prix
+gameid=NM00029
+platform=256
+
+[data]
+subdir=NM00029
+elf=proverb.elf
+dongle=NM00029.ps2
+mediasrc=NM00029.chd
+media=DVD

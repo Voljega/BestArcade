@@ -1,0 +1,12 @@
+
+[game]
+name=The Battle of YuYu Hakusho - Deathmatch! Dark Martial Arts Association
+gameid=NM00035
+platform=256
+
+[data]
+subdir=NM00035
+elf=proverb.elf
+dongle=NM00035.ps2
+mediasrc=NM00035.chd
+media=DVD

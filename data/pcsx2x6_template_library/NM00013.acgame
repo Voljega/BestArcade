@@ -1,0 +1,12 @@
+
+[game]
+name=Mobile Suit Gundam Zeta - A.E.U.G. vs. Titans
+gameid=NM00013
+platform=246
+
+[data]
+subdir=NM00013
+elf=proverb.elf
+dongle=NM00013.ps2
+mediasrc=NM00013.chd
+media=DVD

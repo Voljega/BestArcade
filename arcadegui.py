@@ -192,13 +192,21 @@ class ArcadeGUI:
         wckToolTips.register(useImagesCheckButton, self.guiStrings['useImages'].help)
         useImagesCheckButton.grid(column=3, row=0, padx=20, sticky="W")
 
-        if self.setKey not in ['handheld', 'tvgames', 'chihiro']:
+        if self.setKey not in ['handheld', 'tvgames', 'chihiro', 'namco2x6']:
             self.guiVars['excludeCHDGames'] = Tk.IntVar()
             self.guiVars['excludeCHDGames'].set(self.configuration['excludeCHDGames'])
             excludeCHDGamesCheckButton = ttk.Checkbutton(checkButtonsFrame, text=self.guiStrings['excludeCHDGames'].label,
                                                   variable=self.guiVars['excludeCHDGames'], onvalue=1, offvalue=0)
             wckToolTips.register(excludeCHDGamesCheckButton, self.guiStrings['excludeCHDGames'].help)
             excludeCHDGamesCheckButton.grid(column=4, row=0, padx=20, sticky="W")
+
+        if self.setKey == 'namco2x6':
+            self.guiVars['play'] = Tk.IntVar()
+            self.guiVars['play'].set(self.configuration['play'])
+            playCheckButton = ttk.Checkbutton(checkButtonsFrame, text=self.guiStrings['play'].label,
+                                              variable=self.guiVars['play'], onvalue=1, offvalue=0)
+            wckToolTips.register(playCheckButton, self.guiStrings['play'].help)
+            playCheckButton.grid(column=4, row=0, padx=20, sticky="W")
 
     def __toggleDatOnly(self, init=False):
         """Dry run is implied by dat only: ticked and disabled, its previous value is back when dat only is not"""

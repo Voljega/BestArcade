@@ -1,0 +1,12 @@
+
+[game]
+name=Quiz & Variety Suku Suku Inufuku 2 - More Suku Suku
+gameid=NM00037
+platform=246
+
+[data]
+subdir=NM00037
+elf=proverb.elf
+dongle=NM00037.ps2
+mediasrc=NM00037.chd
+media=CD

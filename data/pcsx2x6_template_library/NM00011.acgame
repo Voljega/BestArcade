@@ -1,0 +1,12 @@
+
+[game]
+name=Pride GP 2003
+gameid=NM00011
+platform=246
+
+[data]
+subdir=NM00011
+elf=proverb.elf
+dongle=NM00011.ps2
+mediasrc=NM00011.chd
+media=DVD

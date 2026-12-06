@@ -1,0 +1,12 @@
+
+[game]
+name=MotoGP
+gameid=NM00039
+platform=256
+
+[data]
+subdir=NM00039
+elf=proverb.elf
+dongle=NM00039.ps2
+mediasrc=NM00039.chd
+media=HDD

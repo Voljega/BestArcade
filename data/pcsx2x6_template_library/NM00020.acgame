@@ -1,0 +1,12 @@
+
+[game]
+name=Dragon Chronicle Online - Great Sky Battle
+gameid=NM00020
+platform=246
+
+[data]
+subdir=NM00020
+elf=proverb.elf
+dongle=NM00020.ps2
+mediasrc=NM00020.chd
+media=CD

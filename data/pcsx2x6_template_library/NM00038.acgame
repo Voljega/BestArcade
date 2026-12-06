@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 9
+gameid=NM00038
+platform=256
+
+[data]
+subdir=NM00038
+elf=proverb.elf
+dongle=NM00038.ps2
+mediasrc=NM00038.chd
+media=DVD

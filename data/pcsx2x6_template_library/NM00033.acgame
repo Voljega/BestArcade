@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 8
+gameid=NM00033
+platform=256
+
+[data]
+subdir=NM00033
+elf=proverb.elf
+dongle=NM00033.ps2
+mediasrc=NM00033.chd
+media=DVD

@@ -16,7 +16,7 @@ dryRun;Dry run;Check this to generate only dat and CSV files, no roms will be co
 datOnly;DAT only;Generate only the filtered dat and CSV files from your dat, without needing a romset (implies Dry run)#nGames are considered present if they are in the dat
 genreSubFolders;Use genre subfolders;Check to use genre subfolders for roms
 useImages;Scrape images;Check to use images for games and folders
-excludeCHDGames;Exclude CHD Games;Check to exclude CHD games from generation
+play;Play! export;Check to export the games for the Play! emulator (MAME zips and CHDs, copied as they are)#nIf not checked, the games are converted to PCSX2x6 games, which need the BIOS, a dongle and the CHD
 verify;Verify;Check that your paths are okay
 save;Save;Save your configuration to file
 proceed;Proceed;Create your romset

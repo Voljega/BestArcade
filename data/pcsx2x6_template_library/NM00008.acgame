@@ -1,0 +1,12 @@
+
+[game]
+name=Wangan Midnight
+gameid=NM00008
+platform=246
+
+[data]
+subdir=NM00008
+elf=proverb.elf
+dongle=NM00008.ps2
+mediasrc=NM00008.chd
+media=CD

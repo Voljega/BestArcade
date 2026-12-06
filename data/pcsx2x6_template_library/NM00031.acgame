@@ -1,0 +1,12 @@
+
+[game]
+name=Soul Calibur III - Arcade Edition
+gameid=NM00031
+platform=246
+
+[data]
+subdir=NM00031
+elf=proverb.elf
+dongle=NM00031.ps2
+mediasrc=NM00031.chd
+media=DVD

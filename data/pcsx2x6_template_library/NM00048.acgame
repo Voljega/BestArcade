@@ -1,0 +1,12 @@
+
+[game]
+name=Fate - Unlimited Codes
+gameid=NM00048
+platform=256
+
+[data]
+subdir=NM00048
+elf=proverb.elf
+dongle=NM00048.ps2
+mediasrc=NM00048.chd
+media=HDD

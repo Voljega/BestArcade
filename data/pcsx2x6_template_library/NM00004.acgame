@@ -1,0 +1,12 @@
+
+[game]
+name=Tekken 4
+gameid=NM00004
+platform=246
+
+[data]
+subdir=NM00004
+elf=proverb.elf
+dongle=NM00004.ps2
+mediasrc=NM00004.chd
+media=DVD

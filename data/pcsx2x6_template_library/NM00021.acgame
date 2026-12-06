@@ -1,0 +1,12 @@
+
+[game]
+name=Cobra - The Arcade
+gameid=NM00021
+platform=256
+
+[data]
+subdir=NM00021
+elf=proverb.elf
+dongle=NM00021.ps2
+mediasrc=NM00021.chd
+media=HDD

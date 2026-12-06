@@ -1,0 +1,12 @@
+
+[game]
+name=Dragon Chronicle - Legendary Master Ark
+gameid=NM00014
+platform=246
+
+[data]
+subdir=NM00014
+elf=proverb.elf
+dongle=NM00014.ps2
+mediasrc=NM00014.chd
+media=CD

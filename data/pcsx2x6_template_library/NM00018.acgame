@@ -1,0 +1,12 @@
+
+[game]
+name=Capcom Fighting Jam
+gameid=NM00018
+platform=246
+
+[data]
+subdir=NM00018
+elf=proverb.elf
+dongle=NM00018.ps2
+mediasrc=NM00018.chd
+media=DVD

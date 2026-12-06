@@ -1,0 +1,12 @@
+
+[game]
+name=Druaga Online - The Story of Aon
+gameid=NM00028
+platform=256
+
+[data]
+subdir=NM00028
+elf=proverb.elf
+dongle=NM00028.ps2
+mediasrc=NM00028.chd
+media=DVD

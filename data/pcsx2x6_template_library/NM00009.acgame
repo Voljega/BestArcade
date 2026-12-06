@@ -1,0 +1,12 @@
+
+[game]
+name=Netchuu! Pro Baseball 2002
+gameid=NM00009
+platform=246
+
+[data]
+subdir=NM00009
+elf=proverb.elf
+dongle=NM00009.ps2
+mediasrc=NM00009.chd
+media=CD

@@ -1,0 +1,12 @@
+
+[game]
+name=Mobile Suit Gundam SEED - Federation vs. Z.A.F.T.
+gameid=NM00024
+platform=246
+
+[data]
+subdir=NM00024
+elf=proverb.elf
+dongle=NM00024.ps2
+mediasrc=NM00024.chd
+media=DVD

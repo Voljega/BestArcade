@@ -1,0 +1,12 @@
+
+[game]
+name=Mobile Suit Gundam - Gundam vs. Gundam
+gameid=NM00043
+platform=256
+
+[data]
+subdir=NM00043
+elf=proverb.elf
+dongle=NM00043.ps2
+mediasrc=NM00043.chd
+media=DVD

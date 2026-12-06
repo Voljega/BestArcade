@@ -1,0 +1,12 @@
+
+[game]
+name=Taiko Drum Master 11
+gameid=NM00044
+platform=256
+
+[data]
+subdir=NM00044
+elf=proverb.elf
+dongle=NM00044.ps2
+mediasrc=NM00044.chd
+media=DVD

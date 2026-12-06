@@ -1,0 +1,12 @@
+
+[game]
+name=Ridge Racer V - Arcade Battle
+gameid=NM00001
+platform=246
+
+[data]
+subdir=NM00001
+elf=proverb.elf
+dongle=NM00001.ps2
+mediasrc=NM00001.chd
+media=CD
