@@ -30,7 +30,11 @@ class GUI:
                ('namcos12', 'Namco System 12'),
                ('namcos22', 'Namco System 22'), ('naomi', 'Naomi'), ('naomi2', 'Naomi 2'),
                ('neogeoaes', 'Neo Geo AES'), ('chihiro', 'Sega Chihiro'), ('model1', 'Sega Model 1'), ('model2', 'Sega Model 2'),
-               ('model3', 'Sega Model 3'), ('taitognet', 'Taito GNet')]
+               ('model3', 'Sega Model 3'), ('sonyzn1', 'Sony ZN-1'),
+               ('sonyzn2', 'Sony ZN-2'),
+               ('taitofx1', 'Taito FX1'),
+               ('taitognet', 'Taito GNet'),
+               ('tecmotps', 'Tecmo TPS')]
 
     def __init__(self, scriptDir, logger, title):
         self.scriptDir = scriptDir
