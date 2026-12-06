@@ -163,7 +163,7 @@ class Sorter:
         scoreSheet.write('rom;' + ';'.join(list(map(lambda key: key + 'Score', self.setKeys))) + '\n')
 
         CSVs, gamelists, roots = dict(), dict(), dict()
-        header = "Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comments;Notes\n"
+        header = utils.csvHeader(True)
         for setKey in self.usingSystems:
             # init CSVS
             CSVs[setKey] = open(os.path.join(self.configuration['exportDir'], setKey + ".csv"), "w", encoding="utf-8")
@@ -211,6 +211,8 @@ class Sorter:
                     games = [favs]
 
                 multiGameFoundInSet = False
+                # sets where a name of the line was already exported, the following names are not handled for them
+                exportedInSets = []
                 for game in games:
                     audit = game + " -> "
                     scores = dict()
@@ -228,7 +230,7 @@ class Sorter:
 
                     selected = []
                     for setKey in self.usingSystems:
-                        selected.append(setKey) if self.__keepSet(keepNotTested, usePreferedSetForGenre,
+                        selected.append(setKey) if setKey not in exportedInSets and self.__keepSet(keepNotTested, usePreferedSetForGenre,
                                                                   self.configuration['exclusionType'], keepLevel,
                                                                   scores,
                                                                   setKey, genre, selected) else None
@@ -246,11 +248,13 @@ class Sorter:
                         image = self.configuration['imgNameFormat'].replace('{rom}', game)
                         if setKey in selected and not excludedBecauseCHDGame:
                             multiGameFoundInSet = True
+                            exportedInSets.append(setKey)
                             utils.setFileCopy(self.configuration['exportDir'], setRom, genre, game, setKey,
                                               useGenreSubFolder, dryRun)
                             utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game, setKey,
                                              useGenreSubFolder, dryRun)
-                            utils.writeCSV(CSVs[setKey], game, scores[setKey], genre, dats[setKey], testForGame, setKey)
+                            utils.writeCSV(CSVs[setKey], game, scores[setKey], genre, dats[setKey], testForGame, setKey,
+                                           self.properties)
                             testStatus = self.getStatus(testForGame[setKey].status) \
                                 if testForGame is not None and setKey in testForGame else 'UNTESTED &amp; FRESHLY ADDED'
                             utils.writeGamelistEntry(gamelists[setKey], game, image, dats[setKey], genre,

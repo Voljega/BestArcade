@@ -100,7 +100,15 @@ def getGameName(game, dat, test, setKey):
     return ''
 
 
-def writeCSV(csvFile, game, score, genre, dat, test, setKey):
+CSV_COLUMNS = ['Genre', 'Name (mame description)', 'Rom name', 'Year', 'Manufacturer', 'Orientation', 'CHD', 'Samples',
+               'Hardware', 'Comments', 'Notes']
+
+
+def csvHeader(withStatus):
+    return ';'.join((['Status'] if withStatus else []) + CSV_COLUMNS) + '\n'
+
+
+def writeCSV(csvFile, game, score, genre, dat, test, setKey, properties=None):
     name = getGameName(game, dat, test, setKey)
     if game in dat:
         year = dat[game].year
@@ -115,14 +123,17 @@ def writeCSV(csvFile, game, score, genre, dat, test, setKey):
     else:
         hardware, comments, notes = '', '', ''
 
+    if properties is not None and game in properties:
+        orientation, chd, samples = properties[game].orientation, properties[game].chd, properties[game].samples
+    else:
+        orientation, chd, samples = '', '', ''
+
     genreExport = genre.replace('[', '')
     genreExport = genreExport.replace(']', '')
+    columns = [genreExport, name, game, year, manufacturer, orientation, chd, samples, hardware, comments, notes]
     if score is not None:
-        csvFile.write("%i;%s;%s;%s;%s;%s;%s;%s;%s\n" % (score, genreExport, name, game, year,
-                                                        manufacturer, hardware, comments, notes))
-    else:
-        csvFile.write(
-            "%s;%s;%s;%s;%s;%s;%s;%s\n" % (genreExport, name, game, year, manufacturer, hardware, comments, notes))
+        columns.insert(0, str(score))
+    csvFile.write(';'.join(columns) + '\n')
 
 
 def writeGamelistHiddenEntry(gamelistFile, game, genre, useGenreSubFolder, extension='.zip'):

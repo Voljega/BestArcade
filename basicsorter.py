@@ -82,7 +82,7 @@ class BasicSorter:
         scrapeImages = True if self.configuration['useImages'] == '1' and self.configuration['images'] else False
 
         CSVs, gamelists, roots = dict(), dict(), dict()
-        header = "Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comments;Notes\n"
+        header = utils.csvHeader(False)
 
         # init CSVS
         CSVs[self.setKey] = open(os.path.join(self.configuration['exportDir'], self.setKey + ".csv"), "w",
@@ -155,7 +155,8 @@ class BasicSorter:
                                               self.setKey, useGenreSubFolder, dryRun)
                             utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game,
                                              self.setKey, useGenreSubFolder, dryRun)
-                        utils.writeCSV(CSVs[self.setKey], game, None, genre, dats[self.setKey], None, self.setKey)
+                        utils.writeCSV(CSVs[self.setKey], game, None, genre, dats[self.setKey], None, self.setKey,
+                                       self.properties)
                         utils.writeGamelistEntry(gamelists[self.setKey], game, image, dats[self.setKey], genre,
                                                  useGenreSubFolder, None, self.setKey, None,
                                                  '.bin' if self.__isChihiro() else utils.romExtension(setRom))

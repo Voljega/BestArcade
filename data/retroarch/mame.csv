@@ -332,7 +332,7 @@ Status;Genre;Name (mame description);Rom name;Year;Manufacturer;Hardware;Comment
 3;Misc;Aaargh (Arcadia);ar_argh;1988;Arcadia Systems;;;
 3;Misc;Action Hollywood;actionhw;1995;TCH;;;
 3;Misc;Ali Baba and 40 Thieves;alibaba;1982;Sega;;;
-2;Misc;Alien Arena (Stargate upgrade);alienaru;1985;Duncan Brown;;;
+2;Misc;Alien Arena;alienar;1985;Duncan Brown;;;
 3;Misc;Alien Crush (United Amusements PC Engine);aliencr;1989;Hudson Soft;;;
 3;Misc;Amidar;amidar;1982;Konami;;;
 1;Misc;Angel Kids (Japan);angelkds;1988;Sega / Nasco?;;bad controls (no right);

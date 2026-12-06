@@ -14,16 +14,21 @@ def loadTest(testFile, key, allTests):
 
     countLine = 0
 
-    for line in file.readlines()[1:]:
+    lines = file.readlines()
+    # columns are found by their title, so files with or without the orientation, CHD and samples ones are read
+    titles = [cleanString(title) for title in lines[0].split(";")]
+    column = lambda line, title: cleanString(line[titles.index(title)])
+
+    for line in lines[1:]:
         countLine = countLine + 1
         testLine = line.split(";")
         # print(testLine)
-        rom = cleanString(testLine[3])
-        status = int(cleanString(testLine[0])) if cleanString(testLine[0]) != '' else -1
+        rom = column(testLine, 'Rom name')
+        status = int(column(testLine, 'Status')) if column(testLine, 'Status') != '' else -1
         # print(rom,status)
-        test = Test(status, cleanString(testLine[1]), cleanString(testLine[2]),
-                    rom, cleanString(testLine[4]), cleanString(testLine[5]),
-                    cleanString(testLine[6]), cleanString(testLine[7]), cleanString(testLine[8]))
+        test = Test(status, column(testLine, 'Genre'), column(testLine, 'Name (mame description)'),
+                    rom, column(testLine, 'Year'), column(testLine, 'Manufacturer'),
+                    column(testLine, 'Hardware'), column(testLine, 'Comments'), column(testLine, 'Notes'))
         if rom not in allTests:
             allTests[rom] = dict()
         allTests[rom][key] = test
