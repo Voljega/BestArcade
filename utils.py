@@ -2,6 +2,7 @@ import collections
 import os.path
 import shutil
 import gamelist
+from drivers import hardwareOf
 
 GUIString = collections.namedtuple('GUIString', 'id label help order')
 
@@ -108,7 +109,7 @@ def csvHeader(withStatus):
     return ';'.join((['Status'] if withStatus else []) + CSV_COLUMNS) + '\n'
 
 
-def writeCSV(csvFile, game, score, genre, dat, test, setKey, properties=None):
+def writeCSV(csvFile, game, score, genre, dat, test, setKey, properties=None, drivers=None):
     name = getGameName(game, dat, test, setKey)
     if game in dat:
         year = dat[game].year
@@ -122,6 +123,9 @@ def writeCSV(csvFile, game, score, genre, dat, test, setKey, properties=None):
         notes = test[setKey].notes
     else:
         hardware, comments, notes = '', '', ''
+    # the hardware of the driver table wins over the one of the test file
+    if game in dat:
+        hardware = hardwareOf(dat[game], drivers, hardware)
 
     if properties is not None and game in properties:
         orientation, chd, samples = properties[game].orientation, properties[game].chd, properties[game].samples
@@ -141,7 +145,7 @@ def writeGamelistHiddenEntry(gamelistFile, game, genre, useGenreSubFolder, exten
 
 
 def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder, test, setKey, testStatus,
-                       extension='.zip'):
+                       extension='.zip', drivers=None):
     frontPic = "./downloaded_images/" + image
 
     fullName = getGameName(game, dat, test, setKey)
@@ -156,9 +160,10 @@ def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder,
     if game in dat:
         year = dat[game].year if dat[game].year else ''
         developer = dat[game].manufacturer.replace('&', '&amp;') if dat[game].manufacturer else ''
+        manufacturer = dat[game].manufacturer or ''
         cloneof = dat[game].cloneof
     else:
-        year, developer, cloneof = '', '', ''
+        year, developer, manufacturer, cloneof = '', '', '', ''
 
     if test is not None and setKey in test:
         hardware = test[setKey].hardware
@@ -166,12 +171,17 @@ def writeGamelistEntry(gamelistFile, game, image, dat, genre, useGenreSubFolder,
         notes = test[setKey].notes
     else:
         hardware, comments, notes = '', '', ''
+    # same hardware as the CSV: the driver table wins over the test file
+    if game in dat:
+        hardware = hardwareOf(dat[game], drivers, hardware)
 
-    desc = ('Rom : ' + game + ' , Clone of : ' + cloneof + '\n') if cloneof else ('Rom : ' + game + '\n')
-    desc = desc + ('Fullname : ' + fullName + '\n')
+    desc = fullName + '\n'
+    desc = desc + (('Rom : ' + game + ' , Clone of : ' + cloneof + '\n') if cloneof else ('Rom : ' + game + '\n'))
+    desc = desc + (('Manufacturer : ' + manufacturer + '\n') if manufacturer else '')
+    desc = desc + (('Hardware : ' + hardware + '\n') if hardware else '')
+    desc = desc + (('Year : ' + year + '\n') if year else '')
     if testStatus is not None:
         desc = desc + ('Status : ' + testStatus + '\n')
-    desc = desc + (('Hardware : ' + hardware + '\n') if hardware else '')
     desc = desc + ((comments + '\n') if comments else '')
     desc = desc + ((notes + '\n') if notes else '')
     desc = desc + '        '

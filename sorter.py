@@ -7,6 +7,7 @@ import fav
 import test
 import dat
 import properties
+import drivers
 
 class Sorter:
     setKeys = ['fbneo', 'mame']
@@ -53,6 +54,7 @@ class Sorter:
                                        self.usingSystems, self.logger)
         self.logger.log('\n<--------- Load Property File --------->')
         self.properties = properties.loadProperties(os.path.join(self.scriptDir, utils.dataDir, 'arcade.properties'))
+        self.drivers = drivers.loadDrivers(os.path.join(self.scriptDir, utils.dataDir, 'drivers.csv'))
 
     def __isDatOnly(self):
         return self.configuration.get('datOnly') == '1'
@@ -254,12 +256,12 @@ class Sorter:
                             utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game, setKey,
                                              useGenreSubFolder, dryRun)
                             utils.writeCSV(CSVs[setKey], game, scores[setKey], genre, dats[setKey], testForGame, setKey,
-                                           self.properties)
+                                           self.properties, self.drivers)
                             testStatus = self.getStatus(testForGame[setKey].status) \
                                 if testForGame is not None and setKey in testForGame else 'UNTESTED &amp; FRESHLY ADDED'
                             utils.writeGamelistEntry(gamelists[setKey], game, image, dats[setKey], genre,
                                                      useGenreSubFolder, testForGame, setKey, testStatus,
-                                                     utils.romExtension(setRom))
+                                                     utils.romExtension(setRom), self.drivers)
                             roots[setKey].append(dats[setKey][game].node) if game in dats[setKey] else None
                             if scrapeImages:
                                 imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],

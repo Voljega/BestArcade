@@ -67,8 +67,26 @@ def convert(scriptDir, game, zipPath, chdPath, outputDir, logger):
     return result is not None
 
 
+README = """Chihiro export of Sega Chihiro games
+
+This folder holds the games (.bin netboot images, gamelist.xml and images) and the bios folder that the emulator
+needs elsewhere. Copy them like this, from the root of your emulation folder:
+
+  bios       ->  bios/chihiro                  (the bios files of the chihiro and seganetw MAME zips)
+  the rest   ->  roms/chihiro                  (everything but bios and this file)
+
+The bios folder can then be deleted from the roms folder.
+"""
+
+
+def writeReadme(exportDir):
+    with open(os.path.join(exportDir, 'readme.txt'), 'w', encoding='utf-8', newline='\r\n') as file:
+        file.write(README)
+
+
 def extractBios(romsetDir, bioses, exportDir, dryRun, logger):
-    targetDir = os.path.join(exportDir, 'bios', SET_KEY)
+    """The bios files in exportDir/bios, exportDir being the folder of the set in the export"""
+    targetDir = os.path.join(exportDir, 'bios')
     for bios in bioses:
         zipPath = os.path.join(romsetDir, bios + '.zip')
         if not os.path.isfile(zipPath):

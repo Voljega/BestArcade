@@ -70,7 +70,7 @@ class ArcadeGUI:
         wckToolTips.register(self.selectRomsetDirButton, self.guiStrings['selectRomsetDir'].help)
         setRow = setRow + 1
 
-        if self.setKey not in ['handheld', 'tvgames']:
+        if self.setKey not in ['lcdgames', 'tvgames']:
             label = ttk.Label(self.romsetFrame, text=self.guiStrings['chd'].label)
             wckToolTips.register(label, self.guiStrings['chd'].help)
             label.grid(column=0, row=setRow, padx=5, sticky="W")
@@ -192,7 +192,7 @@ class ArcadeGUI:
         wckToolTips.register(useImagesCheckButton, self.guiStrings['useImages'].help)
         useImagesCheckButton.grid(column=3, row=0, padx=20, sticky="W")
 
-        if self.setKey not in ['handheld', 'tvgames', 'chihiro', 'namco2x6']:
+        if self.setKey not in ['lcdgames', 'tvgames', 'chihiro', 'namco2x6']:
             self.guiVars['excludeCHDGames'] = Tk.IntVar()
             self.guiVars['excludeCHDGames'].set(self.configuration['excludeCHDGames'])
             excludeCHDGamesCheckButton = ttk.Checkbutton(checkButtonsFrame, text=self.guiStrings['excludeCHDGames'].label,

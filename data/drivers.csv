@@ -1,0 +1,1467 @@
+driver;manufacturer;hardware
+acorn/ssfindo.cpp;Acorn;Archimedes
+alliedleisure/aztarac.cpp;Centuri;Aztarac
+alliedleisure/killcom.cpp;Centuri;Killer Comet
+alpha/alpha68k.cpp;Alpha Denshi;Alpha68k
+alpha/alpha68k_i.cpp;Alpha Denshi;Alpha68k
+alpha/alpha68k_n.cpp;Alpha Denshi;Alpha68k
+alpha/champbas.cpp;Alpha Denshi;Champion Baseball
+alpha/equites.cpp;Alpha Denshi;Equites
+alpha/splendor.cpp;Alpha Denshi;Splendor Blast
+amiga/alg.cpp;American Laser Games;ALG
+amiga/arsystems.cpp;Arcadia Systems;Arcadia
+amiga/upscope.cpp;Grand Products;Upscope
+atari/akkaarrh.cpp;Atari;Akka Arrh
+atari/arcadecl.cpp;Atari;Arcade Classics
+atari/asteroid.cpp;Atari;Asteroids
+atari/atarifb.cpp;Atari;Atari Football
+atari/atarig1.cpp;Atari;G1
+atari/atarig42.cpp;Atari;G42
+atari/atarigt.cpp;Atari;GT
+atari/atarigx2.cpp;Atari;GX2
+atari/atarisy1.cpp;Atari;System 1
+atari/atarisy2.cpp;Atari;System 2
+atari/atarisy4.cpp;Atari;System 4
+atari/atetris.cpp;Atari;Tetris
+atari/avalnche.cpp;Atari;Avalanche
+atari/badlands.cpp;Atari;Badlands
+atari/batman.cpp;Atari;Batman
+atari/beathead.cpp;Atari;Beathead
+atari/blstroid.cpp;Atari;Blasteroids
+atari/boxer.cpp;Atari;Boxing
+atari/bsktball.cpp;Atari;Basketball
+atari/bwidow.cpp;Atari;Black Widow
+atari/bzone.cpp;Atari;Battlezone
+atari/canyon.cpp;Atari;Canyon Bomber
+atari/ccastles.cpp;Atari;Crystal Castles
+atari/centiped.cpp;Atari;Centipede
+atari/cloak.cpp;Atari;Cloak & Dagger
+atari/cloud9.cpp;Atari;Cloud 9
+atari/cops.cpp;Atari;Cops 'n Robbers
+atari/cyberbal.cpp;Atari;Cyberball
+atari/cybstorm.cpp;Atari;Cyberstorm
+atari/d_akkaarrh.cpp;Atari;Akka Arrh
+atari/d_arcadecl.cpp;Atari;Arcade Classics
+atari/d_atarig1.cpp;Atari;G1
+atari/d_atarisy1.cpp;Atari;System 1
+atari/d_atarisy2.cpp;Atari;System 2
+atari/d_badlands.cpp;Atari;Badlands
+atari/d_batman.cpp;Atari;Batman
+atari/d_blstroid.cpp;Atari;Blasteroids
+atari/d_eprom.cpp;Atari;Escape from the Planet of the Robot Monsters
+atari/d_gauntlet.cpp;Atari;Gauntlet
+atari/d_klax.cpp;Atari;Klax
+atari/d_marblmd2.cpp;Atari;Marble Madness II
+atari/d_missile.cpp;Atari;Missile Command
+atari/d_rampart.cpp;Atari;Rampart
+atari/d_relief.cpp;Atari;Relief Pitcher
+atari/d_shuuz.cpp;Atari;Shuuz
+atari/d_skullxbo.cpp;Atari;Skull & Xbones
+atari/d_thunderj.cpp;Atari;ThunderJaws
+atari/d_toobin.cpp;Atari;Toobin'
+atari/d_tunhunt.cpp;Atari;Tunnel Hunt
+atari/d_vindictr.cpp;Atari;Vindicators
+atari/d_xybots.cpp;Atari;Xybots
+atari/destroyr.cpp;Atari;Destroyer
+atari/dragrace.cpp;Atari;Drag Race
+atari/eprom.cpp;Atari;Escape from the Planet of the Robot Monsters
+atari/firetrk.cpp;Atari;Fire Truck
+atari/flyball.cpp;Atari;Flyball
+atari/foodf.cpp;Atari;Food Fight
+atari/gauntlet.cpp;Atari;Gauntlet
+atari/harddriv.cpp;Atari;Hard Drivin'
+atari/irobot.cpp;Atari;I, Robot
+atari/jaguar.cpp;Atari;Jaguar
+atari/jedi.cpp;Atari;Return of the Jedi
+atari/klax.cpp;Atari;Klax
+atari/liberatr.cpp;Atari;Liberator
+atari/marblmd2.cpp;Atari;Marble Madness II
+atari/maxaflex.cpp;Atari;Max-A-Flex
+atari/mediagx.cpp;Cyrix;MediaGX
+atari/metalmx.cpp;Atari;Metal Maniax
+atari/mgolf.cpp;Atari;Mini Golf
+atari/mhavoc.cpp;Atari;Major Havoc
+atari/missile.cpp;Atari;Missile Command
+atari/nitedrvr.cpp;Atari;Night Driver
+atari/offtwall.cpp;Atari;Off the Wall
+atari/pong.cpp;Atari;Pong
+atari/poolshrk.cpp;Atari;Pool Shark
+atari/quantum.cpp;Atari;Quantum
+atari/rampart.cpp;Atari;Rampart
+atari/relief.cpp;Atari;Relief Pitcher
+atari/runaway.cpp;Atari;Runaway
+atari/sbrkout.cpp;Atari;Super Breakout
+atari/shuuz.cpp;Atari;Shuuz
+atari/skullxbo.cpp;Atari;Skull & Xbones
+atari/skydiver.cpp;Atari;Sky Diver
+atari/skyraid.cpp;Atari;Sky Raider
+atari/sprint2.cpp;Atari;Sprint 2
+atari/sprint4.cpp;Atari;Sprint 4
+atari/sprint8.cpp;Atari;Sprint 8
+atari/starshp1.cpp;Atari;Starship 1
+atari/starwars.cpp;Atari;Star Wars
+atari/subs.cpp;Atari;Subs
+atari/tank8.cpp;Atari;Tank 8
+atari/tempest.cpp;Atari;Tempest
+atari/thunderj.cpp;Atari;ThunderJaws
+atari/tomcat.cpp;Atari;Tomcat
+atari/toobin.cpp;Atari;Toobin'
+atari/triplhnt.cpp;Atari;Triple Hunt
+atari/tunhunt.cpp;Atari;Tunnel Hunt
+atari/ultratnk.cpp;Atari;Ultra Tank
+atari/videopin.cpp;Atari;Video Pinball
+atari/vindictr.cpp;Atari;Vindicators
+atari/wolfpack.cpp;Atari;Wolf Pack
+atari/xybots.cpp;Atari;Xybots
+atlus/cave.cpp;Cave;Cave 68000
+atlus/ohmygod.cpp;Atlus;Oh My God!
+atlus/patapata.cpp;Atlus;Pata Pata
+bally/astrocde.cpp;Bally;Astrocade
+bally/balsente.cpp;Bally;Bally/Sente
+bally/gridlee.cpp;Bally;Gridlee
+bally/mcr.cpp;Bally;MCR
+bally/mcr3.cpp;Bally;MCR-3
+bally/mcr68.cpp;Bally;MCR/68k
+bally/omegrace.cpp;Bally;Omega Race
+bally/zwackery.cpp;Bally;Zwackery
+bfm/bfcobra.cpp;BFM;Cobra
+capcom/1942.cpp;Capcom;1942
+capcom/1943.cpp;Capcom;1943: The Battle of Midway
+capcom/bionicc.cpp;Capcom;Bionic Commando
+capcom/blktiger.cpp;Capcom;Black Tiger
+capcom/cbasebal.cpp;Capcom;Capcom Baseball
+capcom/commando.cpp;Capcom;Commando
+capcom/cps1.cpp;Capcom;CPS-1
+capcom/cps2.cpp;Capcom;CPS-2
+capcom/cps3.cpp;Capcom;CPS-3
+capcom/d_cps1.cpp;Capcom;CPS-1
+capcom/d_cps2.cpp;Capcom;CPS-2
+capcom/d_mitchell.cpp;Capcom;Mitchell
+capcom/egghunt.cpp;Capcom;Egg Hunt
+capcom/exedexes.cpp;Capcom;Exed Exes
+capcom/gng.cpp;Capcom;Ghosts'n Goblins
+capcom/gunsmoke.cpp;Capcom;Gun.Smoke
+capcom/higemaru.cpp;Capcom;Pirate Ship Higemaru
+capcom/lastduel.cpp;Capcom;Last Duel
+capcom/lwings.cpp;Capcom;Legendary Wings
+capcom/mitchell.cpp;Capcom;Mitchell
+capcom/sf.cpp;Capcom;Street Fighter
+capcom/sidearms.cpp;Capcom;Side Arms
+capcom/sonson.cpp;Capcom;Son Son
+capcom/srumbler.cpp;Capcom;Speed Rumbler
+capcom/supduck.cpp;Capcom;Super Duck
+capcom/tigeroad.cpp;Capcom;Tiger Road
+capcom/tvcapcom.cpp;Capcom;Capcom TV Arcade
+capcom/vulgus.cpp;Capcom;Vulgus
+cave/cavepc.cpp;Cave;Cave PC
+cave/cv1k.cpp;Cave;CV1000
+cave/d_cv1k.cpp;Cave;CV1000
+cave/d_dodonpachi.cpp;Cave;Cave 68000
+cave/d_donpachi.cpp;Cave;Cave 68000
+cave/d_esprade.cpp;Cave;Cave 68000
+cave/d_feversos.cpp;Cave;Cave 68000
+cave/d_gaia.cpp;Cave;Cave 68000
+cave/d_guwange.cpp;Cave;Cave 68000
+cave/d_hotdogst.cpp;Cave;Cave 68000
+cave/d_korokoro.cpp;Cave;Cave 68000
+cave/d_mazinger.cpp;Cave;Cave 68000
+cave/d_metmqstr.cpp;Cave;Cave 68000
+cave/d_pwrinst2.cpp;Cave;Cave 68000
+cave/d_sailormn.cpp;Cave;Cave 68000
+cave/d_uopoko.cpp;Cave;Cave 68000
+cinematronics/cchasm.cpp;Cinematronics;Cosmic Chasm
+cinematronics/cinemat.cpp;Cinematronics;Cinematronics
+cinematronics/embargo.cpp;Cinematronics;Embargo
+cinematronics/jack.cpp;Cinematronics;Jack the Giantkiller
+cinematronics/leland.cpp;Cinematronics;Leland
+cps3/d_cps3.cpp;Capcom;CPS-3
+dataeast/actfancr.cpp;Data East;Act-Fancer
+dataeast/astrof.cpp;Data East;Astro Fighter
+dataeast/backfire.cpp;Data East;Backfire!
+dataeast/battlera.cpp;Data East;Battle Rangers
+dataeast/boogwing.cpp;Data East;Boogie Wings
+dataeast/brkthru.cpp;Data East;Break Thru
+dataeast/btime.cpp;Data East;Burger Time
+dataeast/bwing.cpp;Data East;B-Wings
+dataeast/captaven.cpp;Data East;Captain America
+dataeast/cbuster.cpp;Data East;Crude Buster
+dataeast/chanbara.cpp;Data East;Chanbara
+dataeast/cninja.cpp;Data East;Caveman Ninja
+dataeast/cntsteer.cpp;Data East;Counter Steer
+dataeast/compgolf.cpp;Data East;Competition Golf
+dataeast/d_actfancr.cpp;Data East;Act-Fancer
+dataeast/d_backfire.cpp;Data East;Backfire!
+dataeast/d_boogwing.cpp;Data East;Boogie Wings
+dataeast/d_brkthru.cpp;Data East;Break Thru
+dataeast/d_bwing.cpp;Data East;B-Wings
+dataeast/d_cbuster.cpp;Data East;Crude Buster
+dataeast/d_chanbara.cpp;Data East;Chanbara
+dataeast/d_cninja.cpp;Data East;Caveman Ninja
+dataeast/d_compgolf.cpp;Data East;Competition Golf
+dataeast/d_darkseal.cpp;Data East;Dark Seal
+dataeast/d_dassault.cpp;Data East;Desert Assault
+dataeast/d_dblewing.cpp;Data East;Double Wings
+dataeast/d_dec0.cpp;Data East;DEC-0
+dataeast/d_dec8.cpp;Data East;DEC-8
+dataeast/d_deco156.cpp;Data East;DECO 156
+dataeast/d_deco32.cpp;Data East;DECO32
+dataeast/d_decocass.cpp;Data East;DECO Cassette System
+dataeast/d_decomlc.cpp;Data East;MLC
+dataeast/d_dietgogo.cpp;Data East;Diet Go Go
+dataeast/d_funkyjet.cpp;Data East;Funky Jet
+dataeast/d_karnov.cpp;Data East;Karnov
+dataeast/d_kchamp.cpp;Data East;Karate Champ
+dataeast/d_lemmings.cpp;Data East;Lemmings
+dataeast/d_liberate.cpp;Data East;Liberation
+dataeast/d_madmotor.cpp;Data East;Mad Motor
+dataeast/d_metlclsh.cpp;Data East;Metal Clash
+dataeast/d_progolf.cpp;Data East;Pro Golf
+dataeast/d_rohga.cpp;Data East;Rohga Armor Force
+dataeast/d_shootout.cpp;Data East;Shoot Out
+dataeast/d_sidepckt.cpp;Data East;Side Pocket
+dataeast/d_simpl156.cpp;Data East;Simple 156
+dataeast/d_sshangha.cpp;Data East;Super Shanghai Dragon's Eye
+dataeast/d_supbtime.cpp;Data East;Super Burger Time
+dataeast/d_tumblep.cpp;Data East;Tumble Pop
+dataeast/d_vaportra.cpp;Data East;Vapor Trail
+dataeast/darkseal.cpp;Data East;Dark Seal
+dataeast/dassault.cpp;Data East;Desert Assault
+dataeast/dblewing.cpp;Data East;Double Wings
+dataeast/dec0.cpp;Data East;DEC-0
+dataeast/dec8.cpp;Data East;DEC-8
+dataeast/deco_mlc.cpp;Data East;MLC
+dataeast/decocass.cpp;Data East;DECO Cassette System
+dataeast/dietgo.cpp;Data East;Diet Go Go
+dataeast/dragngun.cpp;Data East;Dragon Gun
+dataeast/exprraid.cpp;Data East;Express Raider
+dataeast/fghthist.cpp;Data East;Fighter's History
+dataeast/firetrap.cpp;Data East;Fire Trap
+dataeast/funkyjet.cpp;Data East;Funky Jet
+dataeast/hvysmsh.cpp;Data East;Heavy Smash
+dataeast/karnov.cpp;Data East;Karnov
+dataeast/kchamp.cpp;Data East;Karate Champ
+dataeast/kingofb.cpp;Data East;King of Boxer
+dataeast/lemmings.cpp;Data East;Lemmings
+dataeast/liberate.cpp;Data East;Liberation
+dataeast/madalien.cpp;Data East;Mad Alien
+dataeast/madmotor.cpp;Data East;Mad Motor
+dataeast/metlclsh.cpp;Data East;Metal Clash
+dataeast/progolf.cpp;Data East;Pro Golf
+dataeast/rohga.cpp;Data East;Rohga Armor Force
+dataeast/shootout.cpp;Data East;Shoot Out
+dataeast/sidepckt.cpp;Data East;Side Pocket
+dataeast/simpl156.cpp;Data East;Simple 156
+dataeast/sshangha.cpp;Data East;Super Shanghai Dragon's Eye
+dataeast/supbtime.cpp;Data East;Super Burger Time
+dataeast/thedeep.cpp;Data East;The Deep
+dataeast/tumbleb.cpp;Data East;Tumble Pop (bootlegs)
+dataeast/vaportra.cpp;Data East;Vapor Trail
+ddr/polyplay.cpp;VEB Polytechnik;Poly-Play
+dgrm/blackt96.cpp;DGRM;Black Touch '96
+dooyong/dooyong.cpp;Dooyong;Dooyong
+dooyong/gundealr.cpp;Dooyong;Gun Dealer
+dynax/ddenlovr.cpp;Dynax;Don Den Lover
+dynax/dynax.cpp;Dynax;Dynax
+dynax/realbrk.cpp;Dynax;Billiard Academy Real Break
+edevices/diverboy.cpp;Electronic Devices;Diver Boy
+edevices/fantland.cpp;Electronic Devices;Fantasy Land
+edevices/mugsmash.cpp;Electronic Devices;Mug Smashers
+edevices/mwarr.cpp;Electronic Devices;Mighty Warriors
+edevices/ppmast93.cpp;Electronic Devices;Ping Pong Masters '93
+edevices/stlforce.cpp;Electronic Devices;Steel Force
+efo/cedar_magnet.cpp;EFO;Cedar Magnet
+efo/cidelsa.cpp;EFO;Cidelsa
+eolith/eolith.cpp;Eolith;Eolith
+eolith/ghosteo.cpp;Eolith;Ghost
+eolith/vegaeo.cpp;Eolith;Vega
+excellent/aquarium.cpp;Excellent System;Aquarium
+excellent/gcpinbal.cpp;Excellent System;Grand Cross Pinball
+excellent/witch.cpp;Excellent System;Witch
+exidy/carpolo.cpp;Exidy;Car Polo
+exidy/circus.cpp;Exidy;Circus
+exidy/exidy.cpp;Exidy;Exidy
+exidy/exidy440.cpp;Exidy;Exidy 440
+exidy/exidyttl.cpp;Exidy;Exidy TTL
+exidy/starfire.cpp;Exidy;Starfire
+exidy/vertigo.cpp;Exidy;Vertigo
+exidy/victory.cpp;Exidy;Victory
+f32/crospang.cpp;F32;Cross Pang
+f32/silvmil.cpp;F32;Silver Millennium
+fuuki/fuukifg2.cpp;Fuuki;Fuuki FG-2
+fuuki/fuukifg3.cpp;Fuuki;Fuuki FG-3
+gaelco/atvtrack.cpp;Gaelco;ATV Track
+gaelco/blmbycar.cpp;Gaelco;Blomby Car
+gaelco/gaelco.cpp;Gaelco;Gaelco
+gaelco/gaelco2.cpp;Gaelco;Gaelco 2
+gaelco/gaelco3d.cpp;Gaelco;Gaelco 3D
+gaelco/gaelcopc.cpp;Gaelco;Gaelco PC
+gaelco/glass.cpp;Gaelco;Glass
+gaelco/rollext.cpp;Gaelco;Rolling Extreme
+gaelco/targeth.cpp;Gaelco;Target Hits
+gaelco/thoop2.cpp;Gaelco;TH Strikes Back
+gaelco/wrally.cpp;Gaelco;World Rally
+gaelco/xorworld.cpp;Gaelco;Xor World
+galaxian/119.cpp;Namco;119
+galaxian/d_119.cpp;Namco;119
+galaxian/d_galaxian.cpp;Namco;Galaxian
+galaxian/dambustr.cpp;Namco;Dambusters
+galaxian/fastfred.cpp;Namco;Fast Freddie
+galaxian/galaxian.cpp;Namco;Galaxian
+galaxian/galaxian_rockclim.cpp;Namco;Rock Climber
+galaxian/galaxold.cpp;Namco;Galaxian (old)
+galaxian/scobra.cpp;Konami;Super Cobra
+galaxian/scramble.cpp;Konami;Scramble
+gametron/gotya.cpp;Gametron;Got-Ya
+gametron/sbugger.cpp;Gametron;Space Bugger
+gottlieb/exterm.cpp;Gottlieb;Exterminator
+gottlieb/gottlieb.cpp;Gottlieb;Gottlieb
+handheld/hh_cop400.cpp;National Semiconductor;COP400
+handheld/hh_cops1.cpp;National Semiconductor;COPS1
+handheld/hh_e0c6200.cpp;Epson;E0C6200
+handheld/hh_hmcs40.cpp;Hitachi;HMCS40
+handheld/hh_melps4.cpp;Mitsubishi;MELPS 4
+handheld/hh_mn1400.cpp;Panasonic;MN1400
+handheld/hh_pic16.cpp;General Instrument;PIC16xx
+handheld/hh_pps41.cpp;Rockwell;PPS-4/1
+handheld/hh_rw5000.cpp;Rockwell;RW5000
+handheld/hh_sm510.cpp;Sharp;SM510
+handheld/hh_tms1k.cpp;Texas Instruments;TMS1000
+handheld/hh_ucom4.cpp;NEC;uCOM-4
+handheld/rzone.cpp;Tiger;R-Zone
+handheld/talkingbb.cpp;Parker Brothers;Starting Lineup Talking Baseball
+handheld/talkingfb.cpp;Parker Brothers;Superstar Lineup Talking Football
+handheld/wildfire.cpp;Parker Brothers;Wildfire
+ice/calchase.cpp;ICE;California Chase
+ice/lethalj.cpp;ICE;Lethal Justice
+ice/skimaxx.cpp;ICE;Ski Maxx
+ice/vp101.cpp;ICE;VP101
+igs/iqblock.cpp;IGS;IQ Block
+igs/lordgun.cpp;IGS;Lord of Gun
+igs/pgm.cpp;IGS;PGM
+igs/pgm2.cpp;IGS;PGM2
+igs/pgm3.cpp;IGS;PGM3
+irem/d_m107.cpp;Irem;M107
+irem/d_m52.cpp;Irem;M52
+irem/d_m57.cpp;Irem;M57
+irem/d_m58.cpp;Irem;M58
+irem/d_m62.cpp;Irem;M62
+irem/d_m63.cpp;Irem;M63
+irem/d_m72.cpp;Irem;M72
+irem/d_m90.cpp;Irem;M90
+irem/d_m92.cpp;Irem;M92
+irem/d_travrusa.cpp;Irem;Traverse USA
+irem/d_vigilant.cpp;Irem;Vigilante
+irem/m10.cpp;Irem;M10
+irem/m107.cpp;Irem;M107
+irem/m52.cpp;Irem;M52
+irem/m57.cpp;Irem;M57
+irem/m58.cpp;Irem;M58
+irem/m62.cpp;Irem;M62
+irem/m63.cpp;Irem;M63
+irem/m72.cpp;Irem;M72
+irem/m90.cpp;Irem;M90
+irem/m92.cpp;Irem;M92
+irem/olibochu.cpp;Irem;Oli-Boo-Chu
+irem/redalert.cpp;Irem;Red Alert
+irem/travrusa.cpp;Irem;Traverse USA
+irem/vigilant.cpp;Irem;Vigilante
+itech/capbowl.cpp;Incredible Technologies;Capcom Bowling
+itech/iteagle.cpp;Incredible Technologies;Eagle
+itech/itech32.cpp;Incredible Technologies;Incredible Technologies 32-bit
+itech/itech8.cpp;Incredible Technologies;Incredible Technologies 8-bit
+jaleco/aeroboto.cpp;Jaleco;Formation Z
+jaleco/argus.cpp;Jaleco;Argus
+jaleco/blueprnt.cpp;Jaleco;Blue Print
+jaleco/cischeat.cpp;Jaleco;Cisco Heat
+jaleco/citycon.cpp;Jaleco;City Connection
+jaleco/dday.cpp;Jaleco;D-Day
+jaleco/exerion.cpp;Jaleco;Exerion
+jaleco/fcombat.cpp;Jaleco;Field Combat
+jaleco/ginganin.cpp;Jaleco;Ginga Ninkyouden
+jaleco/homerun.cpp;Jaleco;Home Run
+jaleco/megasys1.cpp;Jaleco;Mega System 1
+jaleco/momoko.cpp;Jaleco;Momoko 120%
+jaleco/ms32.cpp;Jaleco;Mega System 32
+jaleco/psychic5.cpp;Jaleco;Psychic 5
+jaleco/pturn.cpp;Jaleco;Parallel Turn
+jaleco/skyfox.cpp;Jaleco;Sky Fox
+jaleco/tetrisp2.cpp;Jaleco;Tetris Plus 2 / Mega System 32
+kaneko/airbustr.cpp;Kaneko;Air Buster
+kaneko/djboy.cpp;Kaneko;DJ Boy
+kaneko/hvyunit.cpp;Kaneko;Heavy Unit
+kaneko/jchan.cpp;Kaneko;J-Chan
+kaneko/kaneko16.cpp;Kaneko;Kaneko 16
+kaneko/sandscrp.cpp;Kaneko;Sand Scorpion
+kaneko/snowbros.cpp;Kaneko;Snow Bros.
+kaneko/suprnova.cpp;Kaneko;Super Kaneko Nova System
+konami/88games.cpp;Konami;88 Games
+konami/ajax.cpp;Konami;Ajax
+konami/aliens.cpp;Konami;Aliens
+konami/asterix.cpp;Konami;Asterix
+konami/battlnts.cpp;Konami;Battlantis
+konami/bishi.cpp;Konami;Bishi Bashi
+konami/bladestl.cpp;Konami;Blades of Steel
+konami/blockhl.cpp;Konami;Block Hole
+konami/bottom9.cpp;Konami;Bottom of the Ninth
+konami/chqflag.cpp;Konami;Chequered Flag
+konami/circusc.cpp;Konami;Circus Charlie
+konami/cobra.cpp;Konami;Cobra
+konami/combatsc.cpp;Konami;Combat School
+konami/contra.cpp;Konami;Contra
+konami/crimfght.cpp;Konami;Crime Fighters
+konami/d_88games.cpp;Konami;88 Games
+konami/d_ajax.cpp;Konami;Ajax
+konami/d_aliens.cpp;Konami;Aliens
+konami/d_asterix.cpp;Konami;Asterix
+konami/d_battlnts.cpp;Konami;Battlantis
+konami/d_bishi.cpp;Konami;Bishi Bashi
+konami/d_bladestl.cpp;Konami;Blades of Steel
+konami/d_blockhl.cpp;Konami;Block Hole
+konami/d_bottom9.cpp;Konami;Bottom of the Ninth
+konami/d_chqflag.cpp;Konami;Chequered Flag
+konami/d_circusc.cpp;Konami;Circus Charlie
+konami/d_combatsc.cpp;Konami;Combat School
+konami/d_contra.cpp;Konami;Contra
+konami/d_crimfght.cpp;Konami;Crime Fighters
+konami/d_dbz.cpp;Konami;Dragon Ball Z
+konami/d_ddribble.cpp;Konami;Double Dribble
+konami/d_divebomb.cpp;Konami;Kyuukoukabakugekitai - Dive Bomber Squad
+konami/d_fastlane.cpp;Konami;Fast Lane
+konami/d_finalzr.cpp;Konami;Finalizer
+konami/d_flkatck.cpp;Konami;Flak Attack
+konami/d_gberet.cpp;Konami;Green Beret
+konami/d_gbusters.cpp;Konami;Gang Busters
+konami/d_gijoe.cpp;Konami;GI Joe
+konami/d_gradius3.cpp;Konami;Gradius III
+konami/d_gyruss.cpp;Konami;Gyruss
+konami/d_hcastle.cpp;Konami;Haunted Castle
+konami/d_hexion.cpp;Konami;Hexion
+konami/d_hyperspt.cpp;Konami;Hyper Sports
+konami/d_ironhors.cpp;Konami;Iron Horse
+konami/d_jackal.cpp;Konami;Jackal
+konami/d_jailbrek.cpp;Konami;Jail Break
+konami/d_junofrst.cpp;Konami;Juno First
+konami/d_labyrunr.cpp;Konami;Labyrinth Runner
+konami/d_lethal.cpp;Konami;Lethal Enforcers
+konami/d_mainevt.cpp;Konami;Main Event
+konami/d_megazone.cpp;Konami;Mega Zone
+konami/d_mikie.cpp;Konami;Mikie
+konami/d_moo.cpp;Konami;Moo Mesa
+konami/d_mystwarr.cpp;Konami;Mystic Warriors
+konami/d_nemesis.cpp;Konami;Nemesis
+konami/d_pandoras.cpp;Konami;Pandora's Palace
+konami/d_parodius.cpp;Konami;Parodius Da!: Shinwa kara Owarai e
+konami/d_pingpong.cpp;Konami;Konami's Ping-Pong
+konami/d_pooyan.cpp;Konami;Pooyan
+konami/d_rockrage.cpp;Konami;Rock'n Rage
+konami/d_rocnrope.cpp;Konami;Roc'n Rope
+konami/d_rollerg.cpp;Konami;Rollergames
+konami/d_sbasketb.cpp;Konami;Super Basketball
+konami/d_scotrsht.cpp;Konami;Scooter Shooter
+konami/d_shaolins.cpp;Konami;Kicker
+konami/d_simpsons.cpp;Konami;The Simpsons
+konami/d_spy.cpp;Konami;S.P.Y.: Special Project Y.
+konami/d_surpratk.cpp;Konami;Surprise Attack
+konami/d_thunderx.cpp;Konami;Thunder Cross
+konami/d_timeplt.cpp;Konami;Time Pilot
+konami/d_tmnt.cpp;Konami;TMNT
+konami/d_tp84.cpp;Konami;Time Pilot '84
+konami/d_trackfld.cpp;Konami;Track & Field
+konami/d_tutankhm.cpp;Konami;Tutankham
+konami/d_twin16.cpp;Konami;Twin 16
+konami/d_ultraman.cpp;Konami;Ultraman
+konami/d_vendetta.cpp;Konami;Vendetta
+konami/d_wecleman.cpp;Konami;WEC Le Mans 24
+konami/d_xexex.cpp;Konami;Xexex
+konami/d_xmen.cpp;Konami;X-Men
+konami/d_yiear.cpp;Konami;Yie Ar Kung-Fu
+konami/dbz.cpp;Konami;Dragon Ball Z
+konami/ddribble.cpp;Konami;Double Dribble
+konami/divebomb.cpp;Konami;Kyuukoukabakugekitai - Dive Bomber Squad
+konami/djmain.cpp;Konami;DJ Main
+konami/fastlane.cpp;Konami;Fast Lane
+konami/finalizr.cpp;Konami;Finalizer: Super Transformation
+konami/firebeat.cpp;Konami;Firebeat
+konami/flkatck.cpp;Konami;Flak Attack
+konami/gberet.cpp;Konami;Green Beret
+konami/gijoe.cpp;Konami;GI Joe
+konami/gradius3.cpp;Konami;Gradius III
+konami/gticlub.cpp;Konami;GTI Club
+konami/gyruss.cpp;Konami;Gyruss
+konami/hcastle.cpp;Konami;Haunted Castle
+konami/hexion.cpp;Konami;Hexion
+konami/hornet.cpp;Konami;Hornet
+konami/hyperspt.cpp;Konami;Hyper Sports
+konami/ironhors.cpp;Konami;Iron Horse
+konami/jackal.cpp;Konami;Jackal
+konami/jailbrek.cpp;Konami;Jail Break
+konami/junofrst.cpp;Konami;Juno First
+konami/konamigq.cpp;Konami;GQ
+konami/konamigv.cpp;Konami;GV
+konami/konamigx.cpp;Konami;GX
+konami/konamim2.cpp;Konami;M2
+konami/kpython.cpp;Konami;Python
+konami/ksys573.cpp;Konami;System 573
+konami/labyrunr.cpp;Konami;Labyrinth Runner
+konami/lethal.cpp;Konami;Lethal Enforcers
+konami/mainevt.cpp;Konami;Main Event
+konami/megazone.cpp;Konami;Mega Zone
+konami/mikie.cpp;Konami;Mikie
+konami/moo.cpp;Konami;Moo Mesa
+konami/mystwarr.cpp;Konami;Mystic Warriors
+konami/nemesis.cpp;Konami;Nemesis
+konami/nwk-tr.cpp;Konami;NWK-TR
+konami/otomedius.cpp;Konami;Otomedius
+konami/overdriv.cpp;Konami;Over Drive
+konami/pandoras.cpp;Konami;Pandora's Palace
+konami/parodius.cpp;Konami;Parodius Da!: Shinwa kara Owarai e
+konami/pingpong.cpp;Konami;Konami's Ping-Pong
+konami/plygonet.cpp;Konami;Polygonet Commanders
+konami/pooyan.cpp;Konami;Pooyan
+konami/rockrage.cpp;Konami;Rock'n Rage
+konami/rocnrope.cpp;Konami;Roc'n Rope
+konami/rollerg.cpp;Konami;Rollergames
+konami/rungun.cpp;Konami;Run and Gun
+konami/sbasketb.cpp;Konami;Super Basketball
+konami/scotrsht.cpp;Konami;Scooter Shooter
+konami/shaolins.cpp;Konami;Kicker
+konami/simpsons.cpp;Konami;The Simpsons
+konami/spy.cpp;Konami;S.P.Y.: Special Project Y.
+konami/surpratk.cpp;Konami;Surprise Attack
+konami/thunderx.cpp;Konami;Thunder Cross
+konami/timeplt.cpp;Konami;Time Pilot
+konami/tmnt.cpp;Konami;TMNT
+konami/tmnt2.cpp;Konami;TMNT 2
+konami/tp84.cpp;Konami;Time Pilot '84
+konami/trackfld.cpp;Konami;Track & Field
+konami/tutankhm.cpp;Konami;Tutankham
+konami/twin16.cpp;Konami;Twin 16
+konami/twinkle.cpp;Konami;Twinkle
+konami/ultraman.cpp;Konami;Ultraman
+konami/ultrsprt.cpp;Konami;Ultra Sports
+konami/vendetta.cpp;Konami;Vendetta
+konami/viper.cpp;Konami;Viper
+konami/wecleman.cpp;Konami;WEC Le Mans 24
+konami/xexex.cpp;Konami;Xexex
+konami/xmen.cpp;Konami;X-Men
+konami/yiear.cpp;Konami;Yie Ar Kung-Fu
+konami/zr107.cpp;Konami;ZR107
+meadows/lazercmd.cpp;Meadows;Lazer Command
+meadows/meadows.cpp;Meadows;Meadows
+meadows/warpsped.cpp;Meadows;Warp Speed
+megadrive/d_mdarcbl.cpp;Sega;Mega Drive (bootlegs)
+metro/hyprduel.cpp;Metro;Hyper Duel
+metro/metro.cpp;Metro;Metro
+metro/rabbit.cpp;Metro;Rabbit
+midcoin/wallc.cpp;Midcoin;Wall Crash
+midcoin/wink.cpp;Midcoin;Wink
+midw8080/8080bw.cpp;Midway;8080 Black & White
+midw8080/mw8080bw.cpp;Midway;8080 Black & White
+midway/d_kinst.cpp;Rare;Killer Instinct
+midway/d_tunit.cpp;Midway;T-Unit
+midway/d_wunit.cpp;Midway;W-Unit
+midway/d_xunit.cpp;Midway;X-Unit
+midway/d_yunit.cpp;Midway;Y-Unit
+miltonbradley/milton.cpp;Milton Bradley;Milton
+misc/4enraya.cpp;IDSA;4 En Raya
+misc/amspdwy.cpp;Enerdyne Technologies;American Speedway
+misc/artmagic.cpp;Art & Magic;Art & Magic
+misc/beaminv.cpp;Teknon Kogyo;Beam Invader
+misc/beezer.cpp;Pacific Polytechnical;Beezer
+misc/carrera.cpp;BS Electronics;Carrera
+misc/comebaby.cpp;ExPotato;Come On Baby
+misc/coolpool.cpp;E-Scape EnterMedia;Cool Pool
+misc/crystal.cpp;BrezzaSoft;Crystal System
+misc/cvs.cpp;Century Electronics;CVS
+misc/cybertnk.cpp;Coreland;Cyber Tank
+misc/dgpix.cpp;Saero Entertainment;dgPIX VRender0
+misc/dorachan.cpp;Alpha Denshi;Dora-chan
+misc/dreamwld.cpp;SemiCom;Dream World
+misc/efdt.cpp;Niemer;El Fin Del Tiempo
+misc/efg8080.cpp;EFG Sanremo;Black Hole
+misc/enigma2.cpp;Zilec Electronics;Enigma II
+misc/epos.cpp;Epos;EPOS
+misc/esd16.cpp;ESD;ESD 16-bit
+misc/esripsys.cpp;Entertainment Sciences;Turbo Sub
+misc/flipjack.cpp;Jackson;Flipper Jack
+misc/flower.cpp;Clarue;Flower
+misc/freekick.cpp;Nihon System;Free Kick
+misc/gei.cpp;Grayhound Electronics;Reel Fun
+misc/gotcha.cpp;Dongsung;Got-cha Mini Game Festival
+misc/gunpey.cpp;Bandai;Gunpey
+misc/homedata.cpp;Home Data;Home Data
+misc/ladyfrog.cpp;Mondial Games;Lady Frog
+misc/limenko.cpp;Limenko;Limenko Power System 3
+misc/magictg.cpp;Acclaim;Magic the Gathering: Armageddon
+misc/mcatadv.cpp;Wintechno;Magical Cat Adventure
+misc/megaphx.cpp;Dinamic;Mega Phoenix
+misc/micro3d.cpp;Microprose Games;micro3d
+misc/mirax.cpp;Current Technology;Mirax
+misc/mosaic.cpp;Topis;Mosaic
+misc/musclem.cpp;Inter Geo;Muscle Master
+misc/nexus3d.cpp;Examu;Arcana Heart
+misc/oneshot.cpp;Promat;One Shot One Kill
+misc/paracaidista.cpp;Video Game;Paracaidista
+misc/pasha2.cpp;Dong Sung;Pasha Pasha 2
+misc/pass.cpp;Oksan;Pass
+misc/photon.cpp;<unknown>;Photon
+misc/pipeline.cpp;Daehyun Electronics;Pipeline
+misc/pkscram.cpp;Cosmo Electronics;PK Scramble
+misc/policetr.cpp;P&P Marketing;Police Trainer
+misc/shangkid.cpp;Taiyo System;Shanghai Kid
+misc/skeetsht.cpp;Dynamo;Skeet Shot
+misc/skyarmy.cpp;Shoei;Sky Army
+misc/smotor.cpp;Duintronic;Super Motor
+misc/spcforce.cpp;Venture Line;Space Force
+misc/statriv2.cpp;Status Games;Planet Patrol
+misc/stuntair.cpp;Nuova Videotron;Stunt Air
+misc/tattack.cpp;Shonan;Time Attacker
+misc/taxidriv.cpp;Graphic Techno;Taxi Driver
+misc/tickee.cpp;Hanaho Games;Tickee Tickats
+misc/timelimt.cpp;Chuo;Time Limit
+misc/toratora.cpp;Game Plan;Tora Tora
+misc/tugboat.cpp;Enter-Tech;Tugboat
+misc/vamphalf.cpp;SemiCom;Vamp x1/2
+misc/vampire.cpp;Entertainment Enterprises;Vampire
+misc/xyonix.cpp;Philko;Xyonix
+modelracing/dribling.cpp;Model Racing;Dribbling
+modelracing/sshot.cpp;Model Racing;Super Shot
+msx/sfkick.cpp;MSX;Super Free Kick
+namco/baraduke.cpp;Namco;Baraduke
+namco/galaga.cpp;Namco;Galaga
+namco/gaplus.cpp;Namco;Gaplus
+namco/mappy.cpp;Namco;Mappy
+namco/namcofl.cpp;Namco;Namco FL
+namco/namcona1.cpp;Namco;NA-1
+namco/namconb1.cpp;Namco;NB-1
+namco/namcops2.cpp;Namco;System 246/256
+namco/namcos1.cpp;Namco;System 1
+namco/namcos10.cpp;Namco;System 10
+namco/namcos11.cpp;Namco;System 11
+namco/namcos12.cpp;Namco;System 12
+namco/namcos2.cpp;Namco;System 2
+namco/namcos21.cpp;Namco;System 21
+namco/namcos21_c67.cpp;Namco;System 21
+namco/namcos21_de.cpp;Namco;System 21
+namco/namcos22.cpp;Namco;System 22
+namco/namcos23.cpp;Namco;System 23
+namco/namcos86.cpp;Namco;System 86
+namco/pacland.cpp;Namco;Pac-Land
+namco/polepos.cpp;Namco;Pole Position
+namco/rallyx.cpp;Namco;Rally-X
+namco/shootaway2.cpp;Namco;Shoot Away II
+namco/skykid.cpp;Namco;Sky Kid
+namco/tankbatt.cpp;Namco;Tank Battalion
+namco/tceptor.cpp;Namco;Thunder Ceptor
+namco/toypop.cpp;Namco;Toypop
+namco/turrett.cpp;Namco;Turret Tower
+namco/warpwarp.cpp;Namco;Warp Warp
+nasco/crgolf.cpp;Nasco;Crowns Golf
+nasco/himesiki.cpp;Nasco;Android
+nasco/suprgolf.cpp;Nasco;Super Crowns Golf
+neogeo/d_neogeo.cpp;SNK;Neo Geo
+nes/d_nes.cpp;Nintendo;NES
+nichibutsu/armedf.cpp;Nichibutsu;Armed Formation
+nichibutsu/cclimber.cpp;Nichibutsu;Crazy Climber
+nichibutsu/clshroad.cpp;Nichibutsu;Clash-Road
+nichibutsu/cop01.cpp;Nichibutsu;Cop 01
+nichibutsu/dacholer.cpp;Nichibutsu;Dacholer
+nichibutsu/galivan.cpp;Nichibutsu;Galivan
+nichibutsu/magmax.cpp;Nichibutsu;Mag Max
+nichibutsu/seicross.cpp;Nichibutsu;Seicross
+nichibutsu/terracre.cpp;Nichibutsu;Terra Cresta
+nichibutsu/tubep.cpp;Nichibutsu;Tube Panic
+nichibutsu/wiping.cpp;Nichibutsu;Wiping
+nintendo/aleck64.cpp;Nintendo;Aleck 64
+nintendo/blockfvr.cpp;Nintendo;Block Fever
+nintendo/dkong.cpp;Nintendo;Donkey Kong
+nintendo/mario.cpp;Nintendo;Mario Bros.
+nintendo/mmagic.cpp;Nintendo;Monkey Magic
+nintendo/n8080.cpp;Nintendo;Nintendo 8080
+nintendo/nes_clone.cpp;Various;NES clone
+nintendo/nes_vt02_vt03.cpp;VRT;VT02/VT03
+nintendo/nes_vt09.cpp;VRT;VT09
+nintendo/nes_vt32.cpp;VRT;VT32
+nintendo/nes_vt369_vtunknown.cpp;VRT;VT369
+nintendo/popeye.cpp;Nintendo;Popeye
+nintendo/punchout.cpp;Nintendo;Punch-Out!!
+nintendo/snesb.cpp;Nintendo;SNES bootlegs
+nintendo/spacefb.cpp;Nintendo;Space Firebird
+nintendo/vsnes.cpp;Nintendo;VS. System
+nintendo/vt1682.cpp;VRT;VT1682
+nix/fitfight.cpp;Nix;The History of Martial Arts
+nix/pirates.cpp;Nix;Pirates
+nmk/macrossp.cpp;NMK;Macross Plus
+nmk/nmk16.cpp;NMK;NMK16
+olympia/dday.cpp;Olympia;D-Day
+olympia/lbeach.cpp;Olympia;Long Beach
+olympia/portrait.cpp;Olympia;Portraits
+omori/battlex.cpp;Omori Electric;Battle Cross
+omori/carjmbre.cpp;Omori Electric;Car Jamboree
+omori/popper.cpp;Omori Electric;Popper
+omori/spaceg.cpp;Omori Electric;Space Guerilla
+orca/akazukin.cpp;Orca;Akazukin
+orca/espial.cpp;Orca;Espial
+orca/funkybee.cpp;Orca;Funky Bee
+orca/kyugo.cpp;Orca;Kyugo
+orca/marineb.cpp;Orca;Marine Boy
+orca/sub.cpp;Orca;Sub
+orca/vastar.cpp;Orca;Vastar
+orca/zodiack.cpp;Orca;Zodiack
+pacific/mrflea.cpp;Pacific Novelty;Mr. Flea
+pacific/thief.cpp;Pacific Novelty;Thief
+pacman/jrpacman.cpp;Namco;Jr. Pac-Man
+pacman/pacman.cpp;Namco;Pac-Man
+pacman/pengo.cpp;Namco;Pengo
+pce/uapce.cpp;NEC;PC Engine
+pgm/d_pgm.cpp;IGS;PGM
+pgm2/d_pgm2.cpp;IGS;PGM2
+phoenix/naughtyb.cpp;Amstar;Naughty Boy
+phoenix/phoenix.cpp;Amstar;Phoenix
+phoenix/safarir.cpp;Amstar;Safari Rally
+playmark/playmark.cpp;Playmark;Playmark
+playmark/powerbal.cpp;Playmark;Power Balls
+playmark/sslam.cpp;Playmark;Super Slam
+pre90s/d_1942.cpp;Capcom;1942
+pre90s/d_1943.cpp;Capcom;1943: The Battle of Midway
+pre90s/d_4enraya.cpp;IDSA;4 En Raya
+pre90s/d_aeroboto.cpp;Jaleco;Formation Z
+pre90s/d_akazukin.cpp;Orca;Akazukin
+pre90s/d_alpha68k.cpp;Alpha Denshi;Alpha68k
+pre90s/d_alpha68k1.cpp;Alpha Denshi;Alpha68k
+pre90s/d_alpha68k2.cpp;Alpha Denshi;Alpha68k
+pre90s/d_ambush.cpp;Tecfri;Ambush
+pre90s/d_amspdwy.cpp;Enerdyne Technologies;American Speedway
+pre90s/d_arabian.cpp;Sun Electronics;Arabian
+pre90s/d_argus.cpp;Jaleco;Argus
+pre90s/d_armedf.cpp;Nichibutsu;Armed Formation
+pre90s/d_asteroids.cpp;Atari;Asteroids
+pre90s/d_astrocde.cpp;Bally;Astrocade
+pre90s/d_atetris.cpp;Atari;Tetris
+pre90s/d_aztarac.cpp;Centuri;Aztarac
+pre90s/d_bagman.cpp;Valadon;Bagman
+pre90s/d_baraduke.cpp;Namco;Baraduke
+pre90s/d_battlane.cpp;Technos;Battle Lane! Vol. 5
+pre90s/d_battlex.cpp;Omori Electric;Battle Cross
+pre90s/d_bbusters.cpp;SNK;Beast Busters
+pre90s/d_berzerk.cpp;Stern;Berzerk
+pre90s/d_bionicc.cpp;Capcom;Bionic Commando
+pre90s/d_blktiger.cpp;Capcom;Black Tiger
+pre90s/d_blockade.cpp;Sega;Blockade
+pre90s/d_blockout.cpp;Technos;Block Out
+pre90s/d_blueprnt.cpp;Jaleco;Blue Print
+pre90s/d_bogeyman.cpp;Technos;Bogey Manor
+pre90s/d_bombjack.cpp;Tecmo;Bomb Jack
+pre90s/d_btime.cpp;Data East;Burger Time
+pre90s/d_bwidow.cpp;Atari;Black Widow
+pre90s/d_bzone.cpp;Atari;Battlezone
+pre90s/d_cabal.cpp;Seibu Kaihatsu;Cabal
+pre90s/d_calorie.cpp;Sega;Calorie Kun
+pre90s/d_canyon.cpp;Atari;Canyon Bomber
+pre90s/d_capbowl.cpp;Incredible Technologies;Capcom Bowling
+pre90s/d_carjmbre.cpp;Omori Electric;Car Jamboree
+pre90s/d_cbasebal.cpp;Capcom;Capcom Baseball
+pre90s/d_ccastles.cpp;Atari;Crystal Castles
+pre90s/d_cclimber.cpp;Nichibutsu;Crazy Climber
+pre90s/d_champbas.cpp;Alpha Denshi;Champion Baseball
+pre90s/d_cheekyms.cpp;Universal;Cheeky Mouse
+pre90s/d_chinagat.cpp;Technos;China Gate
+pre90s/d_cinemat.cpp;Cinematronics;Cinematronics
+pre90s/d_circus.cpp;Exidy;Circus
+pre90s/d_citycon.cpp;Jaleco;City Connection
+pre90s/d_cloak.cpp;Atari;Cloak & Dagger
+pre90s/d_cloud9.cpp;Atari;Cloud 9
+pre90s/d_clshroad.cpp;Nichibutsu;Clash-Road
+pre90s/d_commando.cpp;Capcom;Commando
+pre90s/d_cop01.cpp;Nichibutsu;Cop 01
+pre90s/d_cosmic.cpp;Universal;Cosmic Alien
+pre90s/d_cybertnk.cpp;Coreland;Cyber Tank
+pre90s/d_dacholer.cpp;Nichibutsu;Dacholer
+pre90s/d_darkmist.cpp;Seibu Kaihatsu;Dark Mist
+pre90s/d_dday.cpp;Olympia;D-Day
+pre90s/d_ddayjlc.cpp;Jaleco;D-Day
+pre90s/d_ddragon.cpp;Technos;Double Dragon
+pre90s/d_deadang.cpp;Seibu Kaihatsu;Dead Angle
+pre90s/d_djboy.cpp;Kaneko;DJ Boy
+pre90s/d_dkong.cpp;Nintendo;Donkey Kong
+pre90s/d_docastle.cpp;Universal;Mr. Do's Castle
+pre90s/d_dogfgt.cpp;Technos;Dog Fight
+pre90s/d_dorachan.cpp;Alpha Denshi;Dora-chan
+pre90s/d_dribling.cpp;Model Racing;Dribbling
+pre90s/d_drmicro.cpp;Sanritsu;Dr. Micro
+pre90s/d_dynduke.cpp;Seibu Kaihatsu;Dynamite Duke
+pre90s/d_efdt.cpp;Niemer;El Fin Del Tiempo
+pre90s/d_epos.cpp;Epos;EPOS
+pre90s/d_equites.cpp;Alpha Denshi;Equites
+pre90s/d_espial.cpp;Orca;Espial
+pre90s/d_exedexes.cpp;Capcom;Exed Exes
+pre90s/d_exerion.cpp;Jaleco;Exerion
+pre90s/d_exidy.cpp;Exidy;Exidy
+pre90s/d_exidy440.cpp;Exidy;Exidy 440
+pre90s/d_exprraid.cpp;Data East;Express Raider
+pre90s/d_exterm.cpp;Gottlieb;Exterminator
+pre90s/d_fantland.cpp;Electronic Devices;Fantasy Land
+pre90s/d_fastfred.cpp;Namco;Fast Freddie
+pre90s/d_fcombat.cpp;Jaleco;Field Combat
+pre90s/d_firetrap.cpp;Data East;Fire Trap
+pre90s/d_flipjack.cpp;Jackson;Flipper Jack
+pre90s/d_flower.cpp;Clarue;Flower
+pre90s/d_foodf.cpp;Atari;Food Fight
+pre90s/d_freekick.cpp;Nihon System;Free Kick
+pre90s/d_funkybee.cpp;Orca;Funky Bee
+pre90s/d_galaga.cpp;Namco;Galaga
+pre90s/d_galivan.cpp;Nichibutsu;Galivan
+pre90s/d_gaplus.cpp;Namco;Gaplus
+pre90s/d_ginganin.cpp;Jaleco;Ginga Ninkyouden
+pre90s/d_gng.cpp;Capcom;Ghosts'n Goblins
+pre90s/d_goindol.cpp;SunA;Goindol
+pre90s/d_gotya.cpp;Gametron;Got-Ya
+pre90s/d_gridlee.cpp;Bally;Gridlee
+pre90s/d_gunsmoke.cpp;Capcom;Gun.Smoke
+pre90s/d_higemaru.cpp;Capcom;Pirate Ship Higemaru
+pre90s/d_himesiki.cpp;Nasco;Android
+pre90s/d_holeland.cpp;Tecfri;Hole Land
+pre90s/d_hvyunit.cpp;Kaneko;Heavy Unit
+pre90s/d_invaders.cpp;Midway;8080 Black & White
+pre90s/d_iqblock.cpp;IGS;IQ Block
+pre90s/d_jack.cpp;Cinematronics;Jack the Giantkiller
+pre90s/d_jedi.cpp;Atari;Return of the Jedi
+pre90s/d_jrpacman.cpp;Namco;Jr. Pac-Man
+pre90s/d_kangaroo.cpp;Sun Electronics;Kangaroo
+pre90s/d_kingofbox.cpp;Data East;King of Boxer
+pre90s/d_kncljoe.cpp;Seibu Kaihatsu;Knuckle Joe
+pre90s/d_kyugo.cpp;Orca;Kyugo
+pre90s/d_ladybug.cpp;Universal;Lady Bug
+pre90s/d_lasso.cpp;SNK;Lasso
+pre90s/d_lastduel.cpp;Capcom;Last Duel
+pre90s/d_leland.cpp;Cinematronics;Leland
+pre90s/d_lockon.cpp;Tatsumi;Lock-On
+pre90s/d_lwings.cpp;Capcom;Legendary Wings
+pre90s/d_magmax.cpp;Nichibutsu;Mag Max
+pre90s/d_mainsnk.cpp;SNK;Main Event
+pre90s/d_mappy.cpp;Namco;Mappy
+pre90s/d_marineb.cpp;Orca;Marine Boy
+pre90s/d_mario.cpp;Nintendo;Mario Bros.
+pre90s/d_markham.cpp;Sun Electronics;Markham
+pre90s/d_matmania.cpp;Technos;Mat Mania
+pre90s/d_mcr.cpp;Bally;MCR
+pre90s/d_mcr3.cpp;Bally;MCR-3
+pre90s/d_mcr68.cpp;Bally;MCR/68k
+pre90s/d_megasys1.cpp;Jaleco;Mega System 1
+pre90s/d_metlfrzr.cpp;Seibu Kaihatsu;Metal Freezer
+pre90s/d_mhavoc.cpp;Atari;Major Havoc
+pre90s/d_millipede.cpp;Atari;Millipede
+pre90s/d_mirax.cpp;Current Technology;Mirax
+pre90s/d_mmagic.cpp;Nintendo;Monkey Magic
+pre90s/d_momoko.cpp;Jaleco;Momoko 120%
+pre90s/d_mouser.cpp;UPL;Mouser
+pre90s/d_mrdo.cpp;Universal;Mr. Do!
+pre90s/d_mrflea.cpp;Pacific Novelty;Mr. Flea
+pre90s/d_mrjong.cpp;Sanritsu;Mr. Jong
+pre90s/d_munchmo.cpp;SNK;Munch Mobile
+pre90s/d_mustache.cpp;Seibu Kaihatsu;Mustache Boy
+pre90s/d_mystston.cpp;Technos;Mysterious Stones
+pre90s/d_namcos1.cpp;Namco;System 1
+pre90s/d_namcos86.cpp;Namco;System 86
+pre90s/d_naughtyb.cpp;Amstar;Naughty Boy
+pre90s/d_ninjakd2.cpp;UPL;Ninja Kid II
+pre90s/d_nitedrvr.cpp;Atari;Night Driver
+pre90s/d_olibochu.cpp;Irem;Oli-Boo-Chu
+pre90s/d_omegrace.cpp;Bally;Omega Race
+pre90s/d_pac2650.cpp;Namco;Pac-Man 2650
+pre90s/d_pacland.cpp;Namco;Pac-Land
+pre90s/d_pacman.cpp;Namco;Pac-Man
+pre90s/d_pbaction.cpp;Tecmo;Pinball Action
+pre90s/d_phoenix.cpp;Amstar;Phoenix
+pre90s/d_pitnrun.cpp;Taito;Pit & Run
+pre90s/d_pkunwar.cpp;UPL;Penguin-Kun Wars
+pre90s/d_polepos.cpp;Namco;Pole Position
+pre90s/d_popeye.cpp;Nintendo;Popeye
+pre90s/d_popper.cpp;Omori Electric;Popper
+pre90s/d_prehisle.cpp;SNK;Prehistoric Isle
+pre90s/d_psychic5.cpp;Jaleco;Psychic 5
+pre90s/d_pturn.cpp;Jaleco;Parallel Turn
+pre90s/d_punchout.cpp;Nintendo;Punch-Out!!
+pre90s/d_qbert.cpp;Gottlieb;Gottlieb
+pre90s/d_quantum.cpp;Atari;Quantum
+pre90s/d_r2dtank.cpp;Sigma;R2D Tank
+pre90s/d_rallyx.cpp;Namco;Rally-X
+pre90s/d_redclash.cpp;Tehkan;Red Clash
+pre90s/d_renegade.cpp;Technos;Renegade
+pre90s/d_route16.cpp;Sun Electronics;Route 16
+pre90s/d_rpunch.cpp;Video System;Rabbit Punch
+pre90s/d_safarir.cpp;Amstar;Safari Rally
+pre90s/d_sauro.cpp;Tecfri;Sauro
+pre90s/d_scregg.cpp;Technos;Scrambled Egg
+pre90s/d_seicross.cpp;Nichibutsu;Seicross
+pre90s/d_senjyo.cpp;Tecmo;Senjyo
+pre90s/d_sf.cpp;Capcom;Street Fighter
+pre90s/d_shangkid.cpp;Taiyo System;Shanghai Kid
+pre90s/d_sidearms.cpp;Capcom;Side Arms
+pre90s/d_skyarmy.cpp;Shoei;Sky Army
+pre90s/d_skyfox.cpp;Jaleco;Sky Fox
+pre90s/d_skykid.cpp;Namco;Sky Kid
+pre90s/d_snk.cpp;SNK;SNK
+pre90s/d_snk6502.cpp;SNK;SNK 6502
+pre90s/d_snk68.cpp;SNK;SNK 68000
+pre90s/d_solomon.cpp;Tecmo;Solomon's Key
+pre90s/d_sonson.cpp;Capcom;Son Son
+pre90s/d_spacefb.cpp;Nintendo;Space Firebird
+pre90s/d_spbactn.cpp;Tecmo;Super Pinball Action
+pre90s/d_spdodgeb.cpp;Technos;Super Dodge Ball
+pre90s/d_speedbal.cpp;Tecfri;Speed Ball
+pre90s/d_splndrbt.cpp;Alpha Denshi;Splendor Blast
+pre90s/d_sprcros2.cpp;Sanritsu;Super Cross II
+pre90s/d_srumbler.cpp;Capcom;Speed Rumbler
+pre90s/d_ssozumo.cpp;Technos;Syusse Oozumou
+pre90s/d_starwars.cpp;Atari;Star Wars
+pre90s/d_stfight.cpp;Seibu Kaihatsu;Street Fight
+pre90s/d_stuntair.cpp;Nuova Videotron;Stunt Air
+pre90s/d_sub.cpp;Orca;Sub
+pre90s/d_suna8.cpp;SunA;SunA 8-bit
+pre90s/d_tagteam.cpp;Technos;Tag Team Wrestling
+pre90s/d_tail2nose.cpp;Video System;Tail to Nose
+pre90s/d_tankbatt.cpp;Namco;Tank Battalion
+pre90s/d_tankbust.cpp;Valadon;Tank Busters
+pre90s/d_tattack.cpp;Shonan;Time Attacker
+pre90s/d_taxidriv.cpp;Graphic Techno;Taxi Driver
+pre90s/d_tbowl.cpp;Tecmo;Tecmo Bowl
+pre90s/d_tceptor.cpp;Namco;Thunder Ceptor
+pre90s/d_tecmo.cpp;Tecmo;Tecmo
+pre90s/d_tehkanwc.cpp;Tecmo;Tehkan World Cup
+pre90s/d_tempest.cpp;Atari;Tempest
+pre90s/d_terracre.cpp;Nichibutsu;Terra Cresta
+pre90s/d_thedeep.cpp;Data East;The Deep
+pre90s/d_thepit.cpp;Centuri;The Pit
+pre90s/d_thief.cpp;Pacific Novelty;Thief
+pre90s/d_tiamc1.cpp;Soviet;TIA-MC1
+pre90s/d_tigeroad.cpp;Capcom;Tiger Road
+pre90s/d_timelimt.cpp;Chuo;Time Limit
+pre90s/d_toki.cpp;Seibu Kaihatsu;Toki
+pre90s/d_toypop.cpp;Namco;Toypop
+pre90s/d_tsamurai.cpp;Taito;Samurai
+pre90s/d_tubep.cpp;Nichibutsu;Tube Panic
+pre90s/d_tx1.cpp;Tatsumi;TX-1
+pre90s/d_vampire.cpp;Entertainment Enterprises;Vampire
+pre90s/d_vastar.cpp;Orca;Vastar
+pre90s/d_vball.cpp;Technos;U.S. Championship V'Ball
+pre90s/d_vicdual.cpp;Sega;VIC Dual
+pre90s/d_vulgus.cpp;Capcom;Vulgus
+pre90s/d_wallc.cpp;Midcoin;Wall Crash
+pre90s/d_warpwarp.cpp;Namco;Warp Warp
+pre90s/d_wc90.cpp;Tecmo;World Cup '90
+pre90s/d_williams.cpp;Williams;Williams
+pre90s/d_wink.cpp;Midcoin;Wink
+pre90s/d_wiping.cpp;Nichibutsu;Wiping
+pre90s/d_wiz.cpp;Seibu Kaihatsu;Wiz
+pre90s/d_wwfsstar.cpp;Technos;WWF Superstars
+pre90s/d_xain.cpp;Technos;Xain'd Sleena
+pre90s/d_xxmissio.cpp;UPL;XX Mission
+pre90s/d_xyonix.cpp;Philko;Xyonix
+pre90s/d_zaccaria.cpp;Zaccaria;Zaccaria
+pre90s/d_zodiack.cpp;Orca;Zodiack
+pre90s/d_zwackery.cpp;Bally;Zwackery
+promat/1945kiii.cpp;Promat;1945k III
+promat/gstream.cpp;Promat;G-Stream G2020
+psikyo/d_psikyo.cpp;Psikyo;Psikyo
+psikyo/d_psikyo4.cpp;Psikyo;Psikyo 4
+psikyo/d_psikyosh.cpp;Psikyo;Psikyo SH2
+psikyo/psikyo.cpp;Psikyo;Psikyo
+psikyo/psikyo4.cpp;Psikyo;Psikyo 4
+psikyo/psikyosh.cpp;Psikyo;Psikyo SH2
+pst90s/d_1945kiii.cpp;Promat;1945k III
+pst90s/d_aerofgt.cpp;Video System;Aero Fighters
+pst90s/d_airbustr.cpp;Kaneko;Air Buster
+pst90s/d_aquarium.cpp;Excellent System;Aquarium
+pst90s/d_artmagic.cpp;Art & Magic;Art & Magic
+pst90s/d_blackt96.cpp;DGRM;Black Touch '96
+pst90s/d_blmbycar.cpp;Gaelco;Blomby Car
+pst90s/d_bloodbro.cpp;Seibu Kaihatsu;Blood Bros.
+pst90s/d_btoads.cpp;Rare;Battletoads
+pst90s/d_cischeat.cpp;Jaleco;Cisco Heat
+pst90s/d_crospang.cpp;F32;Cross Pang
+pst90s/d_crshrace.cpp;Video System;Lethal Crash Race
+pst90s/d_cyclwarr.cpp;Tatsumi;Cycle Warriors
+pst90s/d_dcon.cpp;Seibu Kaihatsu;D-Con
+pst90s/d_ddragon3.cpp;Technos;Double Dragon 3
+pst90s/d_deniam.cpp;Sega;Deniam
+pst90s/d_diverboy.cpp;Electronic Devices;Diver Boy
+pst90s/d_dooyong.cpp;Dooyong;Dooyong
+pst90s/d_dreamwld.cpp;SemiCom;Dream World
+pst90s/d_drgnmst.cpp;Unico;Dragon Master
+pst90s/d_egghunt.cpp;Capcom;Egg Hunt
+pst90s/d_eolith.cpp;Eolith;Eolith
+pst90s/d_esd16.cpp;ESD;ESD 16-bit
+pst90s/d_f1gp.cpp;Video System;F-1 Grand Prix
+pst90s/d_fuukifg2.cpp;Fuuki;Fuuki FG-2
+pst90s/d_fuukifg3.cpp;Fuuki;Fuuki FG-3
+pst90s/d_gaelco.cpp;Gaelco;Gaelco
+pst90s/d_gaelco2.cpp;Gaelco;Gaelco 2
+pst90s/d_gaiden.cpp;Tecmo;Ninja Gaiden
+pst90s/d_glass.cpp;Gaelco;Glass
+pst90s/d_gotcha.cpp;Dongsung;Got-cha Mini Game Festival
+pst90s/d_gstream.cpp;Promat;G-Stream G2020
+pst90s/d_hyperpac.cpp;SemiCom;Hyper Pacman
+pst90s/d_hyprduel.cpp;Metro;Hyper Duel
+pst90s/d_inufuku.cpp;Video System;Inufuku
+pst90s/d_itech32.cpp;Incredible Technologies;Incredible Technologies 32-bit
+pst90s/d_itech8.cpp;Incredible Technologies;Incredible Technologies 8-bit
+pst90s/d_jchan.cpp;Kaneko;J-Chan
+pst90s/d_kaneko16.cpp;Kaneko;Kaneko 16
+pst90s/d_kickgoal.cpp;TCH;Kick Goal
+pst90s/d_ladyfrog.cpp;Mondial Games;Lady Frog
+pst90s/d_legionna.cpp;Seibu Kaihatsu;Legionnaire
+pst90s/d_limenko.cpp;Limenko;Limenko Power System 3
+pst90s/d_littlerb.cpp;TCH;Little Robin
+pst90s/d_lordgun.cpp;IGS;Lord of Gun
+pst90s/d_macrossp.cpp;NMK;Macross Plus
+pst90s/d_mcatadv.cpp;Wintechno;Magical Cat Adventure
+pst90s/d_megaphx.cpp;Dinamic;Mega Phoenix
+pst90s/d_metro.cpp;Metro;Metro
+pst90s/d_mosaic.cpp;Topis;Mosaic
+pst90s/d_ms32.cpp;Jaleco;Mega System 32
+pst90s/d_mugsmash.cpp;Electronic Devices;Mug Smashers
+pst90s/d_musclem.cpp;Inter Geo;Muscle Master
+pst90s/d_mwarr.cpp;Electronic Devices;Mighty Warriors
+pst90s/d_namcona1.cpp;Namco;NA-1
+pst90s/d_namconb1.cpp;Namco;NB-1
+pst90s/d_namcos2.cpp;Namco;System 2
+pst90s/d_nmk16.cpp;NMK;NMK16
+pst90s/d_ohmygod.cpp;Atlus;Oh My God!
+pst90s/d_oneshot.cpp;Promat;One Shot One Kill
+pst90s/d_pasha2.cpp;Dong Sung;Pasha Pasha 2
+pst90s/d_pass.cpp;Oksan;Pass
+pst90s/d_patapata.cpp;Atlus;Pata Pata
+pst90s/d_pipedrm.cpp;Video System;Pipe Dream
+pst90s/d_pirates.cpp;Nix;Pirates
+pst90s/d_pkscram.cpp;Cosmo Electronics;PK Scramble
+pst90s/d_playmark.cpp;Playmark;Playmark
+pst90s/d_powerbal.cpp;Playmark;Power Balls
+pst90s/d_powerins.cpp;Atlus;Power Instinct
+pst90s/d_ppmast93.cpp;Electronic Devices;Ping Pong Masters '93
+pst90s/d_pushman.cpp;Comad;Pushman
+pst90s/d_rabbit.cpp;Metro;Rabbit
+pst90s/d_raiden.cpp;Seibu Kaihatsu;Raiden
+pst90s/d_raiden2.cpp;Seibu Kaihatsu;Raiden 2
+pst90s/d_sandscrp.cpp;Kaneko;Sand Scorpion
+pst90s/d_seibuspi.cpp;Seibu Kaihatsu;SPI
+pst90s/d_seta.cpp;Seta;Seta
+pst90s/d_seta2.cpp;Seta;Seta 2
+pst90s/d_shadfrce.cpp;Technos;Shadow Force
+pst90s/d_shangha3.cpp;Sun Electronics;Shanghai 3
+pst90s/d_silkroad.cpp;Unico;Silk Road
+pst90s/d_silvmil.cpp;F32;Silver Millennium
+pst90s/d_speedspn.cpp;TCH;Speed Spin
+pst90s/d_ssv.cpp;Seta;SSV
+pst90s/d_suna16.cpp;SunA;SunA 16-bit
+pst90s/d_supduck.cpp;Capcom;Super Duck
+pst90s/d_suprnova.cpp;Kaneko;Super Kaneko Nova System
+pst90s/d_taotaido.cpp;Video System;Tao Taido
+pst90s/d_targeth.cpp;Gaelco;Target Hits
+pst90s/d_tecmo16.cpp;Tecmo;Tecmo 16
+pst90s/d_tecmosys.cpp;Tecmo;Tecmo System
+pst90s/d_tetrisp2.cpp;Jaleco;Tetris Plus 2 / Mega System 32
+pst90s/d_thoop2.cpp;Gaelco;TH Strikes Back
+pst90s/d_topdrive.cpp;TCH;Top Driving
+pst90s/d_tumbleb.cpp;Data East;Tumble Pop (bootlegs)
+pst90s/d_unico.cpp;Unico;Unico
+pst90s/d_vamphalf.cpp;SemiCom;Vamp x1/2
+pst90s/d_vegaeo.cpp;Eolith;Vega
+pst90s/d_welltris.cpp;Video System;Welltris
+pst90s/d_wrally.cpp;Gaelco;World Rally
+pst90s/d_wwfwfest.cpp;Technos;WWF WrestleFest
+pst90s/d_x2222.cpp;Oriental Soft;x2222
+pst90s/d_xorworld.cpp;Gaelco;Xor World
+pst90s/d_yunsun16.cpp;Yun Sung;Yun Sung 16-bit
+pst90s/d_yunsung8.cpp;Yun Sung;Yun Sung 8-bit
+ramtek/m79amb.cpp;Ramtek;M79 Ambush
+rare/btoads.cpp;Rare;Battletoads
+rare/kinst.cpp;Rare;Killer Instinct
+sanritsu/appoooh.cpp;Sanritsu;Appoooh
+sanritsu/bankp.cpp;Sanritsu;Bank Panic
+sanritsu/drmicro.cpp;Sanritsu;Dr. Micro
+sanritsu/mermaid.cpp;Sanritsu;Mermaid
+sanritsu/mrjong.cpp;Sanritsu;Mr. Jong
+sanritsu/sprcros2.cpp;Sanritsu;Super Cross II
+sega/angelkds.cpp;Sega;Angel Kids
+sega/blockade.cpp;Sega;Blockade
+sega/chihiro.cpp;Sega;Chihiro
+sega/coolridr.cpp;Sega;Cool Riders
+sega/d_angelkds.cpp;Sega;Angel Kids
+sega/d_appoooh.cpp;Sanritsu;Appoooh
+sega/d_bankp.cpp;Sanritsu;Bank Panic
+sega/d_hangon.cpp;Sega;Hang-On
+sega/d_model1.cpp;Sega;Model 1
+sega/d_model2.cpp;Sega;Model 2
+sega/d_outrun.cpp;Sega;Out Run
+sega/d_segac2.cpp;Sega;C2 (System C-2)
+sega/d_segae.cpp;Sega;System E
+sega/d_segag80r.cpp;Sega;G-80 Raster
+sega/d_segag80v.cpp;Sega;G-80 Vector
+sega/d_segas32.cpp;Sega;System 32
+sega/d_suprloco.cpp;Sega;Super Locomotive
+sega/d_sys1.cpp;Sega;System 1
+sega/d_sys16a.cpp;Sega;System 16A
+sega/d_sys16b.cpp;Sega;System 16B
+sega/d_sys18.cpp;Sega;System 18
+sega/d_sys24.cpp;Sega;System 24
+sega/d_turbo.cpp;Sega;Turbo
+sega/d_xbrd.cpp;Sega;X Board
+sega/d_ybrd.cpp;Sega;Y Board
+sega/d_zaxxon.cpp;Sega;Zaxxon
+sega/dc_atomiswave.cpp;Sammy;Atomiswave
+sega/deniam.cpp;Sega;Deniam
+sega/hikaru.cpp;Sega;Hikaru
+sega/hshavoc.cpp;Sega;Hot Shots Havoc
+sega/megadriv_rad.cpp;Radica;Mega Drive
+sega/megadriv_sunmix.cpp;Sega;Mega Drive (bootlegs)
+sega/model1.cpp;Sega;Model 1
+sega/model2.cpp;Sega;Model 2
+sega/model3.cpp;Sega;Model 3
+sega/naomi.cpp;Sega;NAOMI / NAOMI 2
+sega/segac2.cpp;Sega;C2 (System C-2)
+sega/segae.cpp;Sega;System E
+sega/segag80r.cpp;Sega;G-80 Raster
+sega/segag80v.cpp;Sega;G-80 Vector
+sega/segahang.cpp;Sega;Hang-On
+sega/segaorun.cpp;Sega;Out Run
+sega/segas16a.cpp;Sega;System 16A
+sega/segas16b.cpp;Sega;System 16B
+sega/segas18.cpp;Sega;System 18
+sega/segas24.cpp;Sega;System 24
+sega/segas32.cpp;Sega;System 32
+sega/segasp.cpp;Sega;System SP
+sega/segaxbd.cpp;Sega;X Board
+sega/segaybd.cpp;Sega;Y Board
+sega/sg1000a.cpp;Sega;SG-1000 based
+sega/stactics.cpp;Sega;Space Tactics
+sega/stv.cpp;Sega;ST-V
+sega/suprloco.cpp;Sega;Super Locomotive
+sega/system1.cpp;Sega;System 1
+sega/timetrv.cpp;Sega;Time Traveler
+sega/turbo.cpp;Sega;Turbo
+sega/vicdual.cpp;Sega;VIC Dual
+sega/zaxxon.cpp;Sega;Zaxxon
+seibu/airraid.cpp;Seibu Kaihatsu;Air Raid
+seibu/bloodbro.cpp;Seibu Kaihatsu;Blood Bros.
+seibu/cabal.cpp;Seibu Kaihatsu;Cabal
+seibu/darkmist.cpp;Seibu Kaihatsu;Dark Mist
+seibu/dcon.cpp;Seibu Kaihatsu;D-Con
+seibu/deadang.cpp;Seibu Kaihatsu;Dead Angle
+seibu/dynduke.cpp;Seibu Kaihatsu;Dynamite Duke
+seibu/kncljoe.cpp;Seibu Kaihatsu;Knuckle Joe
+seibu/legionna.cpp;Seibu Kaihatsu;Legionnaire
+seibu/metlfrzr.cpp;Seibu Kaihatsu;Metal Freezer
+seibu/mustache.cpp;Seibu Kaihatsu;Mustache Boy
+seibu/panicr.cpp;Seibu Kaihatsu;Panic Road
+seibu/raiden.cpp;Seibu Kaihatsu;Raiden
+seibu/raiden2.cpp;Seibu Kaihatsu;Raiden 2
+seibu/seibuspi.cpp;Seibu Kaihatsu;SPI
+seibu/stfight.cpp;Seibu Kaihatsu;Street Fight
+seibu/toki.cpp;Seibu Kaihatsu;Toki
+seibu/wiz.cpp;Seibu Kaihatsu;Wiz
+seta/champbwl.cpp;Seta;Champion Bowl
+seta/downtown.cpp;Seta;Seta
+seta/seta.cpp;Seta;Seta
+seta/seta2.cpp;Seta;Seta 2
+seta/simple_st0016.cpp;Seta;ST0016
+seta/speglsht.cpp;Seta;Super Eagle Shot
+seta/ssv.cpp;Seta;SSV
+sigma/nyny.cpp;Sigma;New York! New York!
+sigma/r2dtank.cpp;Sigma;R2D Tank
+sigma/sammymdl.cpp;Sigma;Sammy Medal
+sigma/spiders.cpp;Sigma;Spiders
+snk/bbusters.cpp;SNK;Beast Busters
+snk/hng64.cpp;SNK;Hyper Neo Geo 64
+snk/lasso.cpp;SNK;Lasso
+snk/mainsnk.cpp;SNK;Main Event
+snk/mechatt.cpp;SNK;Mechanized Attack
+snk/munchmo.cpp;SNK;Munch Mobile
+snk/neogeo.cpp;SNK;Neo Geo
+snk/neopcb.cpp;SNK;Neo Geo PCB
+snk/prehisle.cpp;SNK;Prehistoric Isle
+snk/snk.cpp;SNK;SNK
+snk/snk6502.cpp;SNK;SNK 6502
+snk/snk68.cpp;SNK;SNK 68000
+sony/taitogn.cpp;Taito;G-NET
+sony/zn.cpp;Sony;ZN-1/ZN-2
+stern/astinvad.cpp;Stern;Astro Invader
+stern/berzerk.cpp;Stern;Berzerk
+stern/mazerbla.cpp;Stern;Mazer Blazer
+subsino/lastfght.cpp;Subsino;Last Fighting
+subsino/subsino2.cpp;Subsino;Subsino 2
+suna/goindol.cpp;SunA;Goindol
+suna/suna16.cpp;SunA;SunA 16-bit
+suna/suna8.cpp;SunA;SunA 8-bit
+sunelectronics/arabian.cpp;Sun Electronics;Arabian
+sunelectronics/dai3wksi.cpp;Sun Electronics;dai3wksi
+sunelectronics/ikki.cpp;Sun Electronics;Ikki
+sunelectronics/kangaroo.cpp;Sun Electronics;Kangaroo
+sunelectronics/markham.cpp;Sun Electronics;Markham
+sunelectronics/route16.cpp;Sun Electronics;Route 16
+sunelectronics/shangha3.cpp;Sun Electronics;Shanghai 3
+sunelectronics/shanghai.cpp;Sun Electronics;Shanghai
+taito/40love.cpp;Taito;Forty-Love
+taito/arkanoid.cpp;Taito;Arkanoid
+taito/ashnojoe.cpp;Taito;Ashita no Joe
+taito/asuka.cpp;Taito;Asuka & Asuka
+taito/bigevglf.cpp;Taito;Big Event Golf
+taito/bking.cpp;Taito;Birdie King
+taito/bublbobl.cpp;Taito;Bubble Bobble
+taito/buggychl.cpp;Taito;Buggy Challenge
+taito/chaknpop.cpp;Taito;Chack'n Pop
+taito/changela.cpp;Taito;Change Lanes
+taito/crbaloon.cpp;Taito;Crazy Balloon
+taito/cyclemb.cpp;Taito;Cycle Mahbou
+taito/d_arkanoid.cpp;Taito;Arkanoid
+taito/d_ashnojoe.cpp;Taito;Ashita no Joe
+taito/d_asuka.cpp;Taito;Asuka & Asuka
+taito/d_bublbobl.cpp;Taito;Bubble Bobble
+taito/d_buggychl.cpp;Taito;Buggy Challenge
+taito/d_chaknpop.cpp;Taito;Chack'n Pop
+taito/d_crbaloon.cpp;Taito;Crazy Balloon
+taito/d_cyclemb.cpp;Taito;Cycle Mahbou
+taito/d_darius2.cpp;Taito;Darius II
+taito/d_exzisus.cpp;Taito;Exzisus
+taito/d_flstory.cpp;Taito;The FairyLand Story
+taito/d_galastrm.cpp;Taito;Galactic Storm
+taito/d_gladiatr.cpp;Taito;Gladiator
+taito/d_groundfx.cpp;Taito;Ground Effects
+taito/d_gunbuster.cpp;Taito;Gunbuster
+taito/d_halleys.cpp;Taito;Halley's Comet
+taito/d_jollyjgr.cpp;Taito;Jolly Jogger
+taito/d_lkage.cpp;Taito;Legend of Kage
+taito/d_lsasquad.cpp;Taito;Land Sea Air Squad
+taito/d_mexico86.cpp;Taito;Mexico 86
+taito/d_msisaac.cpp;Taito;Metal Soldier Isaac II
+taito/d_nycaptor.cpp;Taito;N.Y. Captor
+taito/d_othunder.cpp;Taito;Operation Thunderbolt
+taito/d_qix.cpp;Taito;Qix
+taito/d_retofinv.cpp;Taito;Return of the Invaders
+taito/d_rollrace.cpp;Taito;Fighting Roller
+taito/d_slapshot.cpp;Taito;Slap Shot
+taito/d_ssrj.cpp;Taito;Super Speed Race Junior
+taito/d_superchs.cpp;Taito;Super Chase
+taito/d_superqix.cpp;Taito;Super Qix
+taito/d_supridr.cpp;Taito;Super Rider
+taito/d_taitob.cpp;Taito;B System
+taito/d_taitof2.cpp;Taito;F2 System
+taito/d_taitof3.cpp;Taito;F3 System
+taito/d_taitoh.cpp;Taito;H System
+taito/d_taitol.cpp;Taito;L System
+taito/d_taitomisc.cpp;Taito;Taito Misc
+taito/d_taitosj.cpp;Taito;SJ System
+taito/d_taitox.cpp;Taito;X System
+taito/d_taitoz.cpp;Taito;Z System
+taito/d_tnzs.cpp;Taito;TNZS
+taito/d_undrfire.cpp;Taito;Under Fire
+taito/d_wyvernf0.cpp;Taito;Wyvern F-0
+taito/darius.cpp;Taito;Darius
+taito/exzisus.cpp;Taito;Exzisus
+taito/fgoal.cpp;Taito;Field Goal
+taito/flstory.cpp;Taito;The FairyLand Story
+taito/galastrm.cpp;Taito;Galactic Storm
+taito/gladiatr.cpp;Taito;Gladiator
+taito/grchamp.cpp;Taito;Grand Champion
+taito/groundfx.cpp;Taito;Ground Effects
+taito/gsword.cpp;Taito;Great Swordsman
+taito/gunbustr.cpp;Taito;Gunbuster
+taito/halleys.cpp;Taito;Halley's Comet
+taito/jollyjgr.cpp;Taito;Jolly Jogger
+taito/kikikai.cpp;Taito;Kiki KaiKai
+taito/lkage.cpp;Taito;Legend of Kage
+taito/lsasquad.cpp;Taito;Land Sea Air Squad
+taito/marinedt.cpp;Taito;Marine Date
+taito/msisaac.cpp;Taito;Metal Soldier Isaac II
+taito/ninjaw.cpp;Taito;Ninja Warriors
+taito/nycaptor.cpp;Taito;N.Y. Captor
+taito/opwolf.cpp;Taito;Operation Wolf
+taito/othunder.cpp;Taito;Operation Thunderbolt
+taito/pitnrun.cpp;Taito;Pit & Run
+taito/qix.cpp;Taito;Qix
+taito/rastan.cpp;Taito;Rastan
+taito/rbisland.cpp;Taito;Rainbow Islands
+taito/retofinv.cpp;Taito;Return of the Invaders
+taito/rollrace.cpp;Taito;Fighting Roller
+taito/roundup.cpp;Taito;Round-Up
+taito/slapshot.cpp;Taito;Slap Shot
+taito/spdheat.cpp;Taito;Super Dead Heat
+taito/sspeedr.cpp;Taito;Super Speed Race
+taito/ssrj.cpp;Taito;Super Speed Race Junior
+taito/superchs.cpp;Taito;Super Chase
+taito/superqix.cpp;Taito;Super Qix
+taito/suprridr.cpp;Taito;Super Rider
+taito/taito_b.cpp;Taito;B System
+taito/taito_f2.cpp;Taito;F2 System
+taito/taito_f3.cpp;Taito;F3 System
+taito/taito_h.cpp;Taito;H System
+taito/taito_l.cpp;Taito;L System
+taito/taito_x.cpp;Taito;X System
+taito/taito_z.cpp;Taito;Z System
+taito/taitoair.cpp;Taito;Air System
+taito/taitojc.cpp;Taito;JC System
+taito/taitopjc.cpp;Taito;Power-JC
+taito/taitosj.cpp;Taito;SJ System
+taito/taitotx.cpp;Taito;Type X
+taito/taitotz.cpp;Taito;Type Zero
+taito/taitowlf.cpp;Taito;Wolf System
+taito/tnzs.cpp;Taito;TNZS
+taito/topspeed.cpp;Taito;Top Speed
+taito/tsamurai.cpp;Taito;Samurai
+taito/undrfire.cpp;Taito;Under Fire
+taito/volfied.cpp;Taito;Volfied
+taito/warriorb.cpp;Taito;Warrior Blade
+taito/wgp.cpp;Taito;World Grand Prix
+taito/wyvernf0.cpp;Taito;Wyvern F-0
+tatsumi/apache3.cpp;Tatsumi;Apache 3
+tatsumi/cyclwarr.cpp;Tatsumi;Cycle Warriors
+tatsumi/lockon.cpp;Tatsumi;Lock-On
+tatsumi/roundup5.cpp;Tatsumi;Round Up 5
+tatsumi/tx1.cpp;Tatsumi;TX-1
+tch/kickgoal.cpp;TCH;Kick Goal
+tch/littlerb.cpp;TCH;Little Robin
+tch/rltennis.cpp;TCH;Reality Tennis
+tch/speedspn.cpp;TCH;Speed Spin
+tch/topdrive.cpp;TCH;Top Driving
+tch/wheelfir.cpp;TCH;Wheels & Fire
+tecfri/ambush.cpp;Tecfri;Ambush
+tecfri/holeland.cpp;Tecfri;Hole Land
+tecfri/sauro.cpp;Tecfri;Sauro
+tecfri/speedbal.cpp;Tecfri;Speed Ball
+technos/battlane.cpp;Technos;Battle Lane! Vol. 5
+technos/blockout.cpp;Technos;Block Out
+technos/bogeyman.cpp;Technos;Bogey Manor
+technos/chinagat.cpp;Technos;China Gate
+technos/ddragon.cpp;Technos;Double Dragon
+technos/ddragon3.cpp;Technos;Double Dragon 3
+technos/dogfgt.cpp;Technos;Dog Fight
+technos/matmania.cpp;Technos;Mat Mania
+technos/mystston.cpp;Technos;Mysterious Stones
+technos/renegade.cpp;Technos;Renegade
+technos/shadfrce.cpp;Technos;Shadow Force
+technos/spdodgeb.cpp;Technos;Super Dodge Ball
+technos/ssozumo.cpp;Technos;Syusse Oozumou
+technos/tagteam.cpp;Technos;Tag Team Wrestling
+technos/vball.cpp;Technos;U.S. Championship V'Ball
+technos/wwfsstar.cpp;Technos;WWF Superstars
+technos/xain.cpp;Technos;Xain'd Sleena
+tecmo/bombjack.cpp;Tecmo;Bomb Jack
+tecmo/gaiden.cpp;Tecmo;Ninja Gaiden
+tecmo/pbaction.cpp;Tecmo;Pinball Action
+tecmo/senjyo.cpp;Tecmo;Senjyo
+tecmo/solomon.cpp;Tecmo;Solomon's Key
+tecmo/spbactn.cpp;Tecmo;Super Pinball Action
+tecmo/tbowl.cpp;Tecmo;Tecmo Bowl
+tecmo/tecmo.cpp;Tecmo;Tecmo
+tecmo/tecmo16.cpp;Tecmo;Tecmo 16
+tecmo/tecmosys.cpp;Tecmo;Tecmo System
+tecmo/tehkanwc.cpp;Tecmo;Tehkan World Cup
+tecmo/wc90.cpp;Tecmo;World Cup '90
+tiger/pylo.cpp;Tiger;Punch Your Lights Out
+toaplan/batsugun.cpp;Toaplan;Batsugun
+toaplan/d_batrider.cpp;Toaplan;Raizing/8ing Batrider
+toaplan/d_batsugun.cpp;Toaplan;Batsugun
+toaplan/d_battleg.cpp;Toaplan;Raizing
+toaplan/d_bbakraid.cpp;Toaplan;Raizing/8ing Batrider
+toaplan/d_dogyuun.cpp;Toaplan;Dogyuun
+toaplan/d_fixeight.cpp;Toaplan;FixEight
+toaplan/d_ghox.cpp;Toaplan;Ghox
+toaplan/d_kbash.cpp;Toaplan;Knuckle Bash
+toaplan/d_kbash2.cpp;Toaplan;Knuckle Bash
+toaplan/d_mahoudai.cpp;Toaplan;Raizing
+toaplan/d_pipibibs.cpp;Toaplan;Pipi & Bibis
+toaplan/d_shippumd.cpp;Toaplan;Raizing
+toaplan/d_slapfght.cpp;Toaplan;Slap Fight
+toaplan/d_snowbro2.cpp;Toaplan;Snow Bros. 2
+toaplan/d_tekipaki.cpp;Toaplan;Teki Paki
+toaplan/d_toaplan1.cpp;Toaplan;Toaplan 1
+toaplan/d_truxton2.cpp;Toaplan;Truxton II
+toaplan/d_twincobr.cpp;Toaplan;Twin Cobra
+toaplan/d_vfive.cpp;Toaplan;Grind Stormer
+toaplan/d_wardner.cpp;Toaplan;Wardner
+toaplan/dogyuun.cpp;Toaplan;Dogyuun
+toaplan/fireshrk.cpp;Toaplan;Fire Shark
+toaplan/fixeight.cpp;Toaplan;FixEight
+toaplan/ghox.cpp;Toaplan;Ghox
+toaplan/kbash.cpp;Toaplan;Knuckle Bash
+toaplan/pipibibi.cpp;Toaplan;Pipi & Bibis
+toaplan/raizing.cpp;Toaplan;Raizing
+toaplan/raizing_batrider.cpp;Toaplan;Raizing/8ing Batrider
+toaplan/rallybik.cpp;Toaplan;Rally Bike
+toaplan/slapfght.cpp;Toaplan;Slap Fight
+toaplan/snowbro2.cpp;Toaplan;Snow Bros. 2
+toaplan/sunwise.cpp;Toaplan;Sunwise
+toaplan/tekipaki.cpp;Toaplan;Teki Paki
+toaplan/toaplan1.cpp;Toaplan;Toaplan 1
+toaplan/truxton2.cpp;Toaplan;Truxton II
+toaplan/twincobr.cpp;Toaplan;Twin Cobra
+toaplan/vfive.cpp;Toaplan;Grind Stormer
+toaplan/wardner.cpp;Toaplan;Wardner
+tvgames/elan_ep3a19a.cpp;Elan;EP3A19A
+tvgames/elan_eu3a05.cpp;Elan;EU3A05
+tvgames/spg2xx.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_dreamlife.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_jakks.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_jakks_gkr.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_lexibook.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_mysprtch.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_pdc.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_senca.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_shredmjr.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_wiwi.cpp;Sunplus;SPG2xx
+tvgames/spg2xx_zone.cpp;Sunplus;SPG2xx
+tvgames/xavix.cpp;SSD Company;XaviX
+tvgames/xavix_2000.cpp;SSD Company;XaviX
+tvgames/xavix_2002.cpp;SSD Company;XaviX
+unico/drgnmst.cpp;Unico;Dragon Master
+unico/silkroad.cpp;Unico;Silk Road
+unico/unico.cpp;Unico;Unico
+universal/cheekyms.cpp;Universal;Cheeky Mouse
+universal/cosmic.cpp;Universal;Cosmic Alien
+universal/cosmicg.cpp;Universal;Cosmic Guerilla
+universal/docastle.cpp;Universal;Mr. Do's Castle
+universal/getaway.cpp;Universal;Get Away
+universal/ladybug.cpp;Universal;Lady Bug
+universal/mrdo.cpp;Universal;Mr. Do!
+universal/sraider.cpp;Universal;Space Raider
+universal/zerohour.cpp;Universal;Zero Hour
+upl/mouser.cpp;UPL;Mouser
+upl/ninjakd2.cpp;UPL;Ninja Kid II
+upl/nova2001.cpp;UPL;Nova 2001
+upl/xxmissio.cpp;UPL;XX Mission
+ussr/tiamc1.cpp;Soviet;TIA-MC1
+valadon/bagman.cpp;Valadon;Bagman
+valadon/tankbust.cpp;Valadon;Tank Busters
+videogames/looping.cpp;Video Games;Looping
+videogames/supertnk.cpp;Video Games;Super Tank
+vsystem/aerofgt.cpp;Video System;Aero Fighters
+vsystem/crshrace.cpp;Video System;Lethal Crash Race
+vsystem/f1gp.cpp;Video System;F-1 Grand Prix
+vsystem/gstriker.cpp;V System;Grand Striker
+vsystem/inufuku.cpp;Video System;Inufuku
+vsystem/pipedrm.cpp;Video System;Pipe Dream
+vsystem/pspikes.cpp;Video System;Power Spikes
+vsystem/rpunch.cpp;Video System;Rabbit Punch
+vsystem/suprslam.cpp;Video System;Super Slams
+vsystem/tail2nos.cpp;Video System;Tail to Nose
+vsystem/taotaido.cpp;Video System;Tao Taido
+vsystem/welltris.cpp;Video System;Welltris
+vtech/gamemachine.cpp;VTech;4 in 1 Electronic Games
+williams/atlantis.cpp;Williams;Atlantis
+williams/midqslvr.cpp;Williams;Quicksilver II
+williams/midtunit.cpp;Williams;Midway T-Unit
+williams/midvunit.cpp;Williams;Midway V-Unit
+williams/midwunit.cpp;Williams;Midway W-Unit
+williams/midxunit.cpp;Williams;Midway X-Unit
+williams/midyunit.cpp;Williams;Midway Y-Unit
+williams/midzeus.cpp;Williams;Midway Zeus
+williams/seattle.cpp;Williams;Midway Seattle
+williams/vegas.cpp;Williams;Midway Vegas
+williams/williams.cpp;Williams;Williams
+wing/superwng.cpp;Wing;Super Wing
+yunsung/paradise.cpp;Yun Sung;Paradise
+yunsung/yunsun16.cpp;Yun Sung;Yun Sung 16-bit
+yunsung/yunsung8.cpp;Yun Sung;Yun Sung 8-bit
+zaccaria/laserbat.cpp;Zaccaria;Laser Battle
+zaccaria/zac1b1120.cpp;Zaccaria;Zaccaria 1B1120
+zaccaria/zaccaria.cpp;Zaccaria;Zaccaria

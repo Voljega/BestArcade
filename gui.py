@@ -19,7 +19,7 @@ class GUI:
     DEFAULT_FONT_SIZE = 9
     THEMES = {'Light': 'flatly', 'Dark': 'darkly'}
     SETTINGS_FILE = 'conf-settings.conf'
-    TABS = [('retroarch', 'Retroarch'), ('systems', 'Arcade Systems'), ('handheld', 'Handhelds'),
+    TABS = [('retroarch', 'Retroarch'), ('systems', 'Arcade Systems'), ('lcdgames', 'LCD Games'),
             ('tvgames', 'TV Games')]
     # the systems of the Arcade Systems tab, chosen with its combobox
     SYSTEMS = [('arcade', 'All Arcade'), ('atomiswave', 'Atomiswave'), ('cave3rd', 'Cave 3rd'),

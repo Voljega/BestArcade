@@ -38,15 +38,26 @@ def parseDat(file, logger):
     return dats
 
 
+def parseHeader(file, setKey):
+    """The header of the dat, or one made from the dat when it has none: a MAME listxml dat has no header"""
+    root = etree.parse(file, etree.XMLParser(encoding="utf-8")).getroot()
+    header = root.find(".//header")
+    if header is not None:
+        return header
+    header = etree.Element('header')
+    build = root.attrib.get('build') or os.path.splitext(os.path.basename(file))[0]
+    etree.SubElement(header, 'name').text = setKey
+    etree.SubElement(header, 'description').text = build
+    return header
+
+
 def parseDats(scriptDir, dataDir, setDats, usingSystems, logger):
     dats = dict()
     for setKey in usingSystems:
-        header = etree.parse(os.path.join(scriptDir, dataDir, setDats[setKey]),
-                             etree.XMLParser(encoding="utf-8")).findall(".//header")
         if os.path.exists(setDats[setKey]):
             datPath = setDats[setKey]
         else:
             datPath = os.path.join(scriptDir, dataDir, setDats[setKey])
         dats[setKey] = parseDat(datPath, logger)
-        dats[setKey + "Header"] = header[0]
+        dats[setKey + "Header"] = parseHeader(datPath, setKey)
     return dats

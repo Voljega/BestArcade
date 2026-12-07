@@ -7,6 +7,7 @@ import utils
 import fav
 import dat
 import properties
+import drivers
 import chihiro
 import pcsx2x6
 
@@ -49,6 +50,7 @@ class BasicSorter:
         self.dats = dat.parseDats(self.scriptDir, utils.dataDir, datsDict, self.usingSystems, self.logger)
         self.logger.log('\n<--------- Load Property File --------->')
         self.properties = properties.loadProperties(os.path.join(self.scriptDir, utils.dataDir, 'arcade.properties'))
+        self.drivers = drivers.loadDrivers(os.path.join(self.scriptDir, utils.dataDir, 'drivers.csv'))
 
     def __isDatOnly(self):
         return self.configuration.get('datOnly') == '1'
@@ -113,8 +115,9 @@ class BasicSorter:
 
         # Chihiro bios files are extracted once for the emulator, not copied alongside the games
         if self.__isChihiro() and not datOnly:
-            chihiro.extractBios(self.configuration[self.setKey], self.bioses, self.configuration['exportDir'], dryRun,
-                                self.logger)
+            chihiro.extractBios(self.configuration[self.setKey], self.bioses,
+                                os.path.join(self.configuration['exportDir'], self.setKey), dryRun, self.logger)
+            chihiro.writeReadme(os.path.join(self.configuration['exportDir'], self.setKey)) if not dryRun else None
         # same for PCSX2x6, which also needs the template library and the game ids
         if self.__isPcsx2x6() and not datOnly:
             pcsx2x6.extractBios(self.configuration[self.setKey], os.path.join(self.configuration['exportDir'], self.setKey),
@@ -174,11 +177,11 @@ class BasicSorter:
                             utils.setCHDCopy(self.configuration['exportDir'], setCHD, genre, game,
                                              self.setKey, useGenreSubFolder, dryRun)
                         utils.writeCSV(CSVs[self.setKey], game, None, genre, dats[self.setKey], None, self.setKey,
-                                       self.properties)
+                                       self.properties, self.drivers)
                         utils.writeGamelistEntry(gamelists[self.setKey], game, image, dats[self.setKey], genre,
                                                  useGenreSubFolder, None, self.setKey, None,
                                                  '.bin' if self.__isChihiro() else '.acgame' if self.__isPcsx2x6()
-                                                 else utils.romExtension(setRom))
+                                                 else utils.romExtension(setRom), self.drivers)
                         roots[self.setKey].append(dats[self.setKey][game].node) if game in dats[self.setKey] else None
                         if scrapeImages:
                             imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
