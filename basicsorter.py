@@ -10,6 +10,7 @@ import properties
 import drivers
 import chihiro
 import pcsx2x6
+from dat import Dat
 
 class BasicSorter:
 
@@ -124,6 +125,7 @@ class BasicSorter:
                                 dryRun, self.logger)
             pcsx2x6.writeReadme(os.path.join(self.configuration['exportDir'], self.setKey)) if not dryRun else None
             self.gameIds = pcsx2x6.loadGameIds(os.path.join(self.scriptDir, utils.dataDir, pcsx2x6.GAMEIDS_FILE))
+            self.__addExtraGames(dats[self.setKey])
 
         for genre in self.favorites.keys():
             self.logger.log("Handling genre " + genre)
@@ -164,6 +166,10 @@ class BasicSorter:
                                              self.properties[game].chd == 'yes'
                     # a game is in the set if it is in the dat when there is no romset
                     inSet = game in dats[self.setKey] if datOnly else setRom is not None
+                    if self.__isPcsx2x6() and not datOnly and setRom is None:
+                        self.logger.log('    ' + game + ' is not in the mame set', self.logger.WARNING)
+                        # its dongle and CHD can be in the extras folder
+                        inSet = pcsx2x6.findExtraCHD(self.configuration.get('extras'), game) is not None
                     if inSet and not excludedBecauseCHDGame and self.__isChihiro() and not datOnly:
                         inSet = self.__convertChihiro(game, genre, dats[self.setKey], useGenreSubFolder, dryRun)
                     if inSet and not excludedBecauseCHDGame and self.__isPcsx2x6() and not datOnly:
@@ -182,7 +188,7 @@ class BasicSorter:
                                                  useGenreSubFolder, None, self.setKey, None,
                                                  '.bin' if self.__isChihiro() else '.acgame' if self.__isPcsx2x6()
                                                  else utils.romExtension(setRom), self.drivers)
-                        roots[self.setKey].append(dats[self.setKey][game].node) if game in dats[self.setKey] else None
+                        roots[self.setKey].append(dats[self.setKey][game].node)                             if game in dats[self.setKey] and dats[self.setKey][game].node is not None else None
                         if scrapeImages:
                             imageFound = utils.setImageCopy(self.configuration['exportDir'], self.configuration['images'],
                                                             image, self.setKey, dryRun)
@@ -198,6 +204,15 @@ class BasicSorter:
                       encoding="utf-8")
         CSVs[self.setKey].close()
         gamelist.closeWrite(gamelists[self.setKey])
+
+    def __addExtraGames(self, dat):
+        """The games of the ini that are not in the dat get the name of their template, for the csv and the gamelist"""
+        templateDir = os.path.join(self.scriptDir, utils.dataDir, pcsx2x6.TEMPLATE_DIR)
+        for genre in self.favorites:
+            for game in self.favorites[genre]:
+                if game not in dat and game in self.gameIds:
+                    dat[game] = Dat(game, pcsx2x6.templateName(templateDir, self.gameIds[game]), '', '', None, False,
+                                    None)
 
     def __convertChihiro(self, game, genre, dat, useGenreSubFolder, dryRun):
         """Convert the game into the output directory, in dry run only check that it can be"""
@@ -229,7 +244,8 @@ class BasicSorter:
         if pcsx2x6.templateFiles(templateDir, gameId) is None:
             self.logger.log('    No PCSX2x6 template for ' + game + ' (' + gameId + ')', self.logger.WARNING)
             return False
-        chdPath = pcsx2x6.findCHD([self.configuration.get('chd'), self.configuration[self.setKey]], game, dat)
+        extras = self.configuration.get('extras')
+        chdPath = pcsx2x6.findCHD([self.configuration.get('chd'), self.configuration[self.setKey]], game, dat)             or pcsx2x6.findExtraCHD(extras, game)
         if chdPath is None:
             self.logger.log('    No CHD found for ' + game, self.logger.WARNING)
             return False
@@ -237,8 +253,10 @@ class BasicSorter:
         zipPaths = [os.path.join(self.configuration[self.setKey], name + '.zip') for name in [game, dat[game].cloneof]
                     if name]
         zipPaths = [path for path in zipPaths if os.path.isfile(path)]
-        if not zipPaths:
-            self.logger.log('    PCSX2x6 conversion needs ' + game + '.zip, .7z is not supported', self.logger.WARNING)
+        extraDongle = pcsx2x6.findExtraDongle(extras, game, self.logger)
+        if not zipPaths and extraDongle is None:
+            self.logger.log('    PCSX2x6 conversion needs ' + game + '.zip, .7z is not supported, or a dongle ' + game +
+                            '.ps2 in the extras folder', self.logger.WARNING)
             return False
         if dryRun:
             return True
@@ -246,7 +264,7 @@ class BasicSorter:
         outputDir = os.path.join(exportDir, self.setKey, genre if useGenreSubFolder else '')
         self.logger.log('    Converting ' + game + ', this takes a while...')
         converted = pcsx2x6.convert(game, gameId, zipPaths, chdPath, outputDir, os.path.join(exportDir, self.setKey, 'memcards'),
-                                    templateDir, dat[game].description, self.logger, pcsx2x6.hasDongle(dat, game))
+                                    templateDir, dat[game].description, self.logger, pcsx2x6.hasDongle(dat, game), extraDongle)
         if not converted:
             self.logger.log('    Conversion of ' + game + ' failed', self.logger.ERROR)
         return converted

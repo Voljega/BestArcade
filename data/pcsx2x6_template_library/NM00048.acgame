@@ -2,7 +2,7 @@
 [game]
 name=Fate - Unlimited Codes
 gameid=NM00048
-platform=256
+platform=246
 
 [data]
 subdir=NM00048

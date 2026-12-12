@@ -4,21 +4,27 @@ A PCSX2x6 game is a .acgame file next to a folder named after the game id, holdi
 image and the dongle. The elf and the .acgame are the ones of the PCSX2x6 template library, the dongle is the memory
 card image of the MAME zip (data and spare area of every page) and the disc image is the CHD of MAME.
 """
+import gzip
 import os
 import re
 import shutil
 import zipfile
+import zlib
 
 SET_KEY = 'namco2x6'
 # bundled in the data directory: the .acgame and elf of every game of the PCSX2x6 template library
 TEMPLATE_DIR = 'pcsx2x6_template_library'
 GAMEIDS_FILE = 'namco2x6_gameids.csv'
 
+# games whose dongle in the MAME zip is a bad dump (the game does not boot with it), with the CRC32 of a correct one
+BAD_DONGLES = {'scptour': '76fc8fdc'}
+
 PAGE_SIZE = 512
 SPARE_SIZE = 16
 CARD_PAGES = 16384
 # a PS2 memory card image with ECC, as a PCSX2x6 dongle
 DONGLE_SIZE = CARD_PAGES * (PAGE_SIZE + SPARE_SIZE)
+CARD_MAGIC = b'Sony PS2 Memory'
 # bios files of the MAME zips of the system 246 and 256, the name is the one of PCSX2x6
 BIOS_ZIPS = {'sys246': 'r27v1602f.7d', 'sys256': 'r27v1602f.8g'}
 
@@ -38,7 +44,7 @@ def findCHD(folders, game, dat):
     """The CHD of the game disc: a game can have a cd and a dvd disk in the dat (taiko7), the dvd one is the game.
     The folder of a game can also hold the disks of its clones, and the disk of a clone can be in the folder of its
     parent"""
-    if game not in dat:
+    if game not in dat or dat[game].node is None:
         return None
     disks = sorted(dat[game].node.findall('disk'), key=lambda disk: disk.get('region') != 'dvd')
     for disk in disks:
@@ -48,6 +54,49 @@ def findCHD(folders, game, dat):
                     path = os.path.join(folder, name, disk.get('name') + '.chd')
                     if os.path.isfile(path):
                         return path
+    return None
+
+
+def templateName(templateDir, gameId):
+    """The name of the game in its .acgame of the template library, empty if it has none"""
+    try:
+        with open(os.path.join(templateDir, gameId + '.acgame'), 'r', encoding='utf-8') as file:
+            match = re.search(r'(?m)^name=(.*)$', file.read())
+    except OSError:
+        return ''
+    return match.group(1).strip() if match else ''
+
+
+def findExtraCHD(extrasDir, game):
+    """The CHD of the game in the extras folder (game.chd or game/anything.chd), None if there is none: it is for the
+    games that are not in the mame set"""
+    if not extrasDir:
+        return None
+    path = os.path.join(extrasDir, game + '.chd')
+    if os.path.isfile(path):
+        return path
+    folder = os.path.join(extrasDir, game)
+    if os.path.isdir(folder):
+        for name in sorted(os.listdir(folder)):
+            if name.lower().endswith('.chd') and os.path.isfile(os.path.join(folder, name)):
+                return os.path.join(folder, name)
+    return None
+
+
+def findExtraDongle(extrasDir, game, logger):
+    """The dongle image of the game in the extras folder (game.ps2, game.bin or game.bin.gz), None if there is none or
+    it is not a memory card image. It wins over the one of the mame zip"""
+    if not extrasDir:
+        return None
+    for extension in ['.ps2', '.bin', '.bin.gz']:
+        path = os.path.join(extrasDir, game + extension)
+        if os.path.isfile(path):
+            with (gzip.open(path, 'rb') if extension.endswith('.gz') else open(path, 'rb')) as file:
+                data = file.read()
+            if len(data) == DONGLE_SIZE and data.startswith(CARD_MAGIC):
+                return data
+            logger.log('    ' + path + ' is not a dongle (a ' + str(DONGLE_SIZE) + ' bytes memory card image), ignored',
+                       logger.WARNING)
     return None
 
 
@@ -80,6 +129,12 @@ def buildZipDongle(zipPath):
                     return b''.join(data[page * PAGE_SIZE:(page + 1) * PAGE_SIZE] +
                                     spareData[page * SPARE_SIZE:(page + 1) * SPARE_SIZE]
                                     for page in range(CARD_PAGES))
+        # a few games (bldyr3b, yuyuhaku, fateulcb, minnadk) have the finished image, under any name
+        for name in names:
+            if archive.getinfo(name).file_size == DONGLE_SIZE:
+                data = archive.read(name)
+                if data.startswith(CARD_MAGIC):
+                    return data
     return None
 
 
@@ -98,20 +153,30 @@ def acgameContent(templateFile, game, name, withDongle=True):
 
 
 def hasDongle(dat, game):
-    """False if the dat gives no memory card to the game: a few games (bootlegs) have no dongle"""
-    return any(rom.get('name', '').endswith('.ic002') for rom in dat[game].node.findall('rom'))
+    """False if the dat gives no memory card to the game nor to its parent: a few games (bootlegs) have no dongle"""
+    for name in [game, dat[game].cloneof]:
+        if name in dat and dat[name].node is not None and any(rom.get('name', '').endswith('.ic002') or rom.get('size') == str(DONGLE_SIZE)
+                               for rom in dat[name].node.findall('rom')):
+            return True
+    return False
 
 
-def convert(game, gameId, zipPaths, chdPath, outputDir, dongleDir, templateDir, name, logger, withDongle=True):
+def convert(game, gameId, zipPaths, chdPath, outputDir, dongleDir, templateDir, name, logger, withDongle=True,
+            extraDongle=None):
     """Create outputDir/game.acgame, outputDir/gameId and the dongle in dongleDir, return False if it could not be done"""
     files = templateFiles(templateDir, gameId)
     if files is None:
         logger.log('    No template for ' + gameId + ' (' + game + ')', logger.ERROR)
         return False
-    dongle = buildDongle(zipPaths) if withDongle else b''
+    withDongle = withDongle or extraDongle is not None
+    dongle = extraDongle if extraDongle is not None else buildDongle(zipPaths) if withDongle else b''
     if dongle is None:
         logger.log('    No memory card files in ' + os.path.basename(zipPaths[0]), logger.ERROR)
         return False
+    if withDongle and extraDongle is None and game in BAD_DONGLES:
+        logger.log('    The dongle of the MAME rom of ' + game + ' (CRC32 ' + format(zlib.crc32(dongle), '08x') +
+                   ') is a bad dump, the game will not boot with it: find a correct dongle with CRC32 ' +
+                   BAD_DONGLES[game] + ' and use it as memcards/' + game + '.ps2', logger.WARNING)
     gameDir = os.path.join(outputDir, gameId)
     os.makedirs(gameDir, exist_ok=True)
     shutil.copy2(files[1], os.path.join(gameDir, 'proverb.elf'))

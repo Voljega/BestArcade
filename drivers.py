@@ -23,7 +23,7 @@ def loadDrivers(driversFile):
 def hardwareOf(entry, drivers, default=''):
     """Hardware of the dat entry from the driver of its game. If the table does not have the driver, the default
     (the hardware of the test file), then the name of the driver file, empty if the dat gives no driver"""
-    driver = entry.node.get('sourcefile') if entry is not None else None
+    driver = entry.node.get('sourcefile') if entry is not None and entry.node is not None else None
     if driver and drivers is not None and driver in drivers:
         return drivers[driver].hardware
     if default:

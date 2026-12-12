@@ -7,6 +7,8 @@ namco2x6;Mame set folder;Path to your mame set
 selectRomsetDir;Select;Select mame set folder
 chd;CHD set folder;Path to your CHD set
 selectCHDDir;Select;Select CHD set folder
+extras;Extra dongles and CHDs;Folder with the dongles and CHDs of the games that are not in the mame set (or whose dongle is a bad dump), leave empty if you have none#nDongle: <game>.ps2 or <game>.bin (a 8,650,752 bytes memory card image), CHD: <game>.chd or <game>/<anything>.chd
+selectExtras;Select;Select extra dongles and CHDs folder
 dat;Mame dat;Path to your mame dat, defaults to the bundled mame.dat
 selectDat;Select;Select dat file
 images;Images folder;Paths to your images set, leave empty if you do not have it

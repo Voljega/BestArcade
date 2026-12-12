@@ -84,6 +84,20 @@ class ArcadeGUI:
             wckToolTips.register(self.selectCHDDirButton, self.guiStrings['selectCHDDir'].help)
             setRow = setRow + 1
 
+        if self.setKey == 'namco2x6':
+            label = ttk.Label(self.romsetFrame, text=self.guiStrings['extras'].label)
+            wckToolTips.register(label, self.guiStrings['extras'].help)
+            label.grid(column=0, row=setRow, padx=5, sticky="W")
+            self.guiVars['extras'] = Tk.StringVar()
+            self.guiVars['extras'].set(self.configuration['extras'])
+            entry = ttk.Entry(self.romsetFrame, textvariable=self.guiVars['extras'])
+            entry.grid(column=1, row=setRow, padx=5, sticky="WE")
+            button = ttk.Button(self.romsetFrame, text=self.guiStrings['selectExtras'].label,
+                                command=lambda: self.__openFileExplorer(True, 'extras', None))
+            button.grid(column=2, row=setRow, padx=5, sticky="WE")
+            wckToolTips.register(button, self.guiStrings['selectExtras'].help)
+            setRow = setRow + 1
+
         label = ttk.Label(self.romsetFrame, text=self.guiStrings['dat'].label)
         wckToolTips.register(label, self.guiStrings['dat'].help)
         label.grid(column=0, row=setRow, padx=5, sticky="W")
@@ -257,7 +271,7 @@ class ArcadeGUI:
         listKeys = sorted(self.guiStrings.values(), key=attrgetter('order'))
         for key in listKeys:
             if key.id not in ['verify', 'save', 'proceed', 'confirm', 'selectRomsetDir', 'selectCHDDir', 'selectDat',
-                              'selectExportDir', 'selectImages', 'selectIni']:
+                              'selectExtras', 'selectExportDir', 'selectImages', 'selectIni']:
                 if key.help:
                     confFile.write('# ' + key.help.replace('#n', '\n# ') + '\n')
                 if key.id == 'images':
@@ -273,7 +287,7 @@ class ArcadeGUI:
         listKeys = sorted(self.guiStrings.values(), key=attrgetter('order'))
         for key in listKeys:
             if key.id not in ['verify', 'save', 'proceed', 'confirm', 'selectRomsetDir', 'selectDat',
-                              'selectExportDir', 'selectImages', 'selectIni']:
+                              'selectExtras', 'selectExportDir', 'selectImages', 'selectIni']:
                 if key.id == 'images':
                     self.configuration['images'] = self.imageFields.value()
                 else:
@@ -291,6 +305,10 @@ class ArcadeGUI:
             if key in self.guiVars and not os.path.exists(self.guiVars[key].get()):
                 error = True
                 self.logger.log(key + ' folder does not exist', self.logger.ERROR)
+        extras = self.guiVars['extras'].get() if 'extras' in self.guiVars else ''
+        if extras and not os.path.exists(extras):
+            error = True
+            self.logger.log('extras folder does not exist', self.logger.ERROR)
         if not os.path.exists(self.guiVars['iniFile'].get()):
             error = True
             self.logger.log('Roms selection ' + self.guiVars['iniFile'].get() + ' does not exist', self.logger.ERROR)

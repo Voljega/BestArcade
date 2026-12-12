@@ -2,7 +2,7 @@
 [game]
 name=Time Crisis 4
 gameid=NM00032
-platform=256
+platform=super256
 
 [data]
 subdir=NM00032

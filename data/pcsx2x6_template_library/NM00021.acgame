@@ -2,7 +2,7 @@
 [game]
 name=Cobra - The Arcade
 gameid=NM00021
-platform=256
+platform=246
 
 [data]
 subdir=NM00021
